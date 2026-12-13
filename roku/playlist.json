@@ -4,12 +4,12 @@
   "loop": true,
   "videos": [
     {
-      "title": "Furious Acid Video 1",
+      "title": "Farm bill",
       "playback_url": "https://raw.githubusercontent.com/furiousacidrecords/furiousacidrecords.github.io/main/roku/videos/fa-tv-7718523725561285902.mp4",
       "streamFormat": "mp4"
     },
     {
-      "title": "Furious Acid Video 2",
+      "title": "Cain trailer",
       "playback_url": "https://raw.githubusercontent.com/furiousacidrecords/furiousacidrecords.github.io/main/roku/videos/fa-tv-7717567555807776030.mp4",
       "streamFormat": "mp4"
     }
