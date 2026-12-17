@@ -68,6 +68,58 @@ th{background:#f4f4f4}tr:nth-child(even){background:#fafafa}
 </nav>
 <a href="/rabbitchemistry/calculator.html">Calculator — Open</a>
 </section>
+<section class="rc-downloads" id="mathsteps" aria-labelledby="ms-title" style="margin:14px 0 18px;border-top:1px solid #d9d2e2">
+<h2 id="ms-title" style="margin:0 0 6px;font-size:23px">MathSteps Classic 3.0</h2>
+<p style="margin:0 0 12px">Enter an algebra, precalculus or calculus problem. Use <strong>AutoStep</strong> for one step at a time or <strong>AutoFinish</strong> for the full solution.</p>
+<nav aria-label="MathSteps Classic" style="display:flex;gap:10px;flex-wrap:wrap;border:0;padding:0;margin:0 0 10px">
+<a href="/rabbitchemistry/mathsteps/" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #49298c;border-radius:5px;background:#583695;color:white;text-decoration:none;padding:12px 15px;font-size:17px;font-weight:700">Open MathSteps in browser</a>
+<button type="button" id="ms-windows" style="cursor:pointer;display:inline-flex;align-items:center;gap:8px;border:1px solid #8b8b8b;border-radius:5px;background:#f4f4f4;color:#111;padding:12px 15px;font:700 17px/1.5 Arial,sans-serif">Windows download (ZIP)</button>
+<a href="/downloads/MathSteps-Stepper.apk" download style="display:inline-flex;align-items:center;gap:8px;border:1px solid #8b8b8b;border-radius:5px;background:#f4f4f4;color:#111;text-decoration:none;padding:12px 15px;font-size:17px;font-weight:700">Android download (APK)</a>
+</nav>
+<div id="ms-result" role="status"></div>
+<noscript>Enable JavaScript to download the Windows ZIP or run MathSteps online.</noscript>
+<details><summary style="cursor:pointer">Installation notes</summary>
+<p>Windows 10 or 11 (64-bit) · 64 MB. Extract the ZIP and run MathSteps-Stepper-Setup.exe. The installer is unsigned and requires Microsoft Edge WebView2.</p>
+<p>Android 8 or later · 425 KB. The APK is signed for direct installation. Both installers are preview builds awaiting device testing.</p>
+</details>
+<script>
+(()=>{
+const button=document.getElementById('ms-windows'),result=document.getElementById('ms-result');
+let url;
+button.addEventListener('click',async()=>{
+ if(button.disabled)return;
+ button.disabled=true;
+ try{
+  if(!url){
+   const parts=[],controller=new AbortController();
+   let next=0,done=0;
+   result.textContent='Preparing Windows download…';
+   async function fetchPart(){
+    while(next<12){
+     const i=next++;
+     const r=await fetch('/downloads/mathsteps-3/w'+String(i).padStart(2,'0')+'.bin',{signal:controller.signal});
+     if(!r.ok)throw Error('download');
+     const data=await r.arrayBuffer();
+     if(data.byteLength!==(i===11?895118:6000000))throw Error('size');
+     parts[i]=data;
+     result.textContent='Downloading MathSteps… '+Math.round(++done/12*100)+'%';
+    }
+   }
+   try{await Promise.all([fetchPart(),fetchPart(),fetchPart()])}catch(e){controller.abort();throw e}
+   result.textContent='Checking the ZIP…';
+   const blob=new Blob(parts,{type:'application/zip'});
+   const digest=await crypto.subtle.digest('SHA-256',await blob.arrayBuffer());
+   if(Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')!=='917da0429db8396fd33962fbea318c1b78cfc64993a295098e8b2057af4ded71')throw Error('checksum');
+   url=URL.createObjectURL(blob)
+  }
+  const a=document.createElement('a');a.href=url;a.download='MathSteps-Stepper-Windows.zip';a.textContent='Save MathSteps-Stepper-Windows.zip';
+  result.replaceChildren('Verified. If the download didn’t start, ',a,'.');a.click();
+ }catch(e){result.textContent='The ZIP could not be downloaded and verified. Please retry or open MathSteps in your browser.'}
+ finally{button.disabled=false}
+});
+})();
+</script>
+</section>
 <section id="charts" tabindex="-1" aria-label="Rabbit Chemistry reference charts">
 <div class="rc-charts-bar"><span class="rc-chart-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="17" rx="2"/><path d="M3.7 9h16.6M3.7 14.5h16.6M9.5 9v11"/></svg></span><a class="rc-icon rc-return" href="#lab" aria-label="Return to the lab" title="Return to the lab"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18.8 18.5v-5a3.5 3.5 0 0 0-3.5-3.5H4.7m0 0 4.8-4.8M4.7 10l4.8 4.8"/></svg></a></div>
 <div class="columns"><article class="parts"><h2 id="parts">Rabbit Chemistry — Parts Library</h2>
