@@ -9,9 +9,12 @@ with sync_playwright() as pw:
         p.goto('http://127.0.0.1:8090/RL/')
         p.wait_for_selector('#V2')
         print(p.locator('#bench').inner_text())
+        import base64
+        print("PREVIEW_"+str(width)+"_"+base64.b64encode(p.screenshot(type="jpeg",quality=48)).decode()+"_END",flush=True)
         p.locator('#V2').drag_to(p.locator('#V1'))
         p.fill('#ml','20')
         p.click('#go')
+        print(p.locator("#status").inner_text(),p.locator("#contents").text_content(),errors)
         assert 'Cu(OH)2' in p.locator('#contents').text_content()
         p.click('#undo')
         if width<760:p.click('#partsToggle')

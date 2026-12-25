@@ -10,6 +10,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          sparse-checkout: |
+            RL/native
+            RL/index.html
+            rabbitchemistry
+            .github/check-rabbit.py
+          sparse-checkout-cone-mode: false
       - name: Test bench, dosing, transfers, and small screen
         run: |
           python -m pip install playwright -q

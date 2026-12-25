@@ -289,7 +289,7 @@ document.addEventListener('pointermove',e=>{
  else msg('Drop on the bench or a vessel · '+drag.el.innerText.split('\n')[0])
 });
 let suppress=false;
-document.addEventListener('click',e=>{if(suppress){e.stopPropagation();e.preventDefault();suppress=false}},true);
+document.addEventListener('click',e=>{if(suppress&&e.target.closest('[data-v],[data-key]')){e.stopPropagation();e.preventDefault();suppress=false}},true);
 document.addEventListener('pointercancel',()=>{drag=null;render()});
 document.addEventListener('pointerup',e=>{
  if(!drag)return;
