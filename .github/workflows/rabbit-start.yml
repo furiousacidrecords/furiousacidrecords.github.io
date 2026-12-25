@@ -1,0 +1,33 @@
+name: Compare original Rabbit Chemistry startup
+on:
+  push:
+    branches: [rabbit-original-fast-start]
+    paths: ['RL/index.html','RL/lab.js','_rabbit/startup.py','.github/workflows/rabbit-start.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            RL
+            _rabbit
+      - run: |
+          cp _rabbit/baseline.html RL/old.html
+          cp _rabbit/baseline.js RL/old.js
+          ls -lh RL/{desktop.zip,simulator.pack,boxedwine.wasm}
+          gzip -9nc RL/simulator.pack > RL/simulator.pack.gz
+          ls -lh RL/simulator.pack.gz
+          gzip -dc RL/simulator.pack.gz | cmp - RL/simulator.pack
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install -q playwright==1.56.0
+          "$RUNNER_TEMP/venv/bin/python" -u _rabbit/startup.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: startup
+          path: '*.png'

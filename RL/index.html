@@ -3,6 +3,18 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://furiousacid.com/RL/">
+<link rel="preload" href="boxedwine.wasm" as="fetch" crossorigin>
+<link rel="preload" href="desktop.zip" as="fetch" crossorigin>
+<link rel="preload" href="reagent-library-33.zip" as="fetch" crossorigin>
+<script>
+const rabbitPack = typeof DecompressionStream === "function" ? "simulator.pack.gz" : "simulator.pack";
+const packLink = document.createElement("link");
+packLink.rel = "preload";
+packLink.as = "fetch";
+packLink.crossOrigin = "anonymous";
+packLink.href = rabbitPack;
+document.head.appendChild(packLink);
+</script>
 <title>Rabbit Chemistry Lab | Furious Acid</title><link rel="stylesheet" href="lab.css">
 <style>.lab-downloads{margin-right:auto;align-self:center;padding:4px 8px;font-size:12px;line-height:1.4}.lab-downloads a{color:#d6c7ff}nav{flex-basis:auto;min-height:32px}
 #stockroom-link{display:inline-flex;align-items:center;padding:4px 8px;color:#e3d8f1;font-size:13px;white-space:nowrap}
@@ -26,5 +38,5 @@
   <iframe id="lab-reference-frame" title="Parts, equipment, calculator and reaction charts"></iframe>
 </dialog>
 <script src="/RL/reference.js" defer></script>
-<script src="browserfs.boxedwine.js"></script><script src="lab.js?v=stockroom33"></script><script src="boxedwine.js"></script>
+<script src="browserfs.boxedwine.js"></script><script src="lab.js?v=parallel34"></script><script src="boxedwine.js"></script>
 <script src="browser-start.js?v=relay1"></script></body></html>

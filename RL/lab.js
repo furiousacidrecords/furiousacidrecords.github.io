@@ -107,6 +107,21 @@ async function readAsset(name) {
     if (!response.ok) throw new Error("Could not read "+name+" ("+response.status+")");
     return new Uint8Array(await response.arrayBuffer());
 }
+async function loadProgram() {
+    if (typeof rabbitPack !== "undefined" && rabbitPack.endsWith(".gz")) {
+        try {
+            const response = await fetch(rabbitPack);
+            if (!response.ok) throw new Error("Compressed copy unavailable");
+            const stream = response.body.pipeThrough(new DecompressionStream("gzip"));
+            const bytes = new Uint8Array(await new Response(stream).arrayBuffer());
+            if (new TextDecoder().decode(bytes.subarray(0,4)) === "RCLB") return bytes;
+        } catch (err) {
+            console.warn("Using original simulator package", err);
+        }
+    }
+    return readAsset("simulator.pack");
+}
+
 function cacheArchive(archive) {
     const recent=new Map();
     let heldBytes=0;
@@ -174,7 +189,7 @@ async function persistent(name) {
 }
 async function mountDesktop() {
     const [system, application, reagents] = await Promise.all([
-        readAsset("desktop.zip"), readAsset("simulator.pack"), readAsset("reagent-library-33.zip")
+        readAsset("desktop.zip"), loadProgram(), readAsset("reagent-library-33.zip")
     ]);
     console.log("Package bytes",system.length,application.length);
     showMessage("Preparing the simulator…");
@@ -188,8 +203,9 @@ async function mountDesktop() {
     const reagentArchive=await makeFs("ZipFS",{zipData:reagentBuffer});
     const lab=createLabDisk(application,reagentArchive);
     step="opening saved work";
-    const disk=await persistent("RabbitChemistryDisk");
-    const labChanges=await persistent("RabbitChemistryProgramChanges");
+    const [disk, labChanges] = await Promise.all([
+        persistent("RabbitChemistryDisk"), persistent("RabbitChemistryProgramChanges")
+    ]);
     const desktop=await makeFs("OverlayFS",{readable:base,writable:disk});
     const applicationDisk=await makeFs("OverlayFS",{readable:lab,writable:labChanges});
     step="mounting the simulator drives";
