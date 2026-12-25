@@ -13,6 +13,7 @@ jobs:
           sparse-checkout: |
             RL/native
             RL/index.html
+            downloads/Rabbit-Chemistry-Windows.zip
             rabbitchemistry
             .github/check-rabbit.py
           sparse-checkout-cone-mode: false

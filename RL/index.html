@@ -9,7 +9,7 @@
 <div class="spacer"></div>
 <a href="/rabbitchemistry/#flask-chart" id="charts" target="_blank">Charts</a><a href="/rabbitchemistry/calculator.html" target="_blank">Calculator</a>
 <a id="classic" href="./classic.html">Classic</a>
-<button id="expand" title="Full window" aria-label="Full window">⛶</button>
+<button id="expand" title="Full window" aria-label="Full window"><svg width="17" height="17" viewBox="0 0 20 20"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
 </header>
 <nav><button id="partsToggle">☰ Parts</button><button id="new">New</button><button id="open">Open</button><input type="file" hidden id="file" accept=".json,.cxc"><button id="save">Save</button>
 <button id="undo" title="Undo">↶ Undo</button><button id="redo" title="Redo">↷</button>
@@ -22,17 +22,17 @@
 <select id="group" aria-label="Parts category"><option>Glassware</option><option>Equipment</option><option>Chemicals</option><option>Indicators</option><option>Stockroom · 33</option><option>Scene parts</option></select></div>
 <section id="list"></section></aside>
 <article>
-<div id="scene"><b id="title">Loading laboratory…</b><div class="spacer"></div><button id="minus">−</button><button id="scale">100%</button><button id="plus">+</button></div>
+<div id="scene"><button id="lessonText" hidden>Lesson</button><b id="title">Loading laboratory…</b><div class="spacer"></div><button id="minus">−</button><button id="scale">100%</button><button id="plus">+</button></div>
 <div id="scroll"><div id="bench"></div></div>
 <div id="dose"><b id="choice">Select a reagent</b><label><input id="amount" type="number" value="10" step="any" min="0" aria-label="Amount"><span id="unit">mL</span></label><label id="concentration"><input id="mol" type="number" value="0.1" min="0" step="any" aria-label="Molarity"> M</label><button id="add">Add</button></div>
 </article>
 <aside id="inspector"><h2>Properties<button class="close">×</button></h2>
 <div class="pad"><select id="active" aria-label="Active vessel"></select><div id="stats"></div>
-<div class="row"><button id="pour">Pour…</button><button id="empty">Empty</button><button id="delete">Remove</button></div>
+<div class="row"><button id="pour">Pour…</button><button id="drip" hidden>Drop</button><button id="empty">Empty</button><button id="delete">Remove</button></div>
 <h3>Temperature</h3><div class="row"><select id="heat" aria-label="Temperature control"><option>Ambient</option><option>Ice bath</option><option>Hot plate</option><option>Bunsen burner</option></select><input id="power" type="range" min="1" max="100" value="50" aria-label="Power"></div>
 <h3>Measurement</h3><div class="row"><select id="probe" aria-label="Measurement"><option>pH</option><option>Temperature</option><option>Volume</option><option>Mass</option><option>Gas</option></select><button id="csv">CSV</button></div>
 <div id="graph"></div><h3>Contents · mmol</h3><section id="contents"></section>
-<button id="link">Connect vessels…</button>
+<button id="particles">Particle view</button><button id="link">Connect vessels…</button>
 </div></aside></main>
 <footer><span id="status" role="status">Preparing the bench…</span><a href="/rabbitchemistry/#downloads" target="_blank">Downloads</a></footer>
 <dialog id="dialog"><form method="dialog"><button class="x" aria-label="Close">×</button></form><div id="body"></div></dialog>

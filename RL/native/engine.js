@@ -19,11 +19,12 @@ export function ph(v){
  if(!v.ml||!v.m[W])return null;
  const m=v.m;
  let d=(m[H]||0)-(m[OH]||0);
- const buffers=[['CH3COOH[aq]','CH3COO-[aq]',4.76],['NH4+[aq]','NH3[aq]',9.25],['HSO4-[aq]','SO4--[aq]',1.99],['HCO3-[aq]','CO3--[aq]',10.33],['H3PO4[aq]','H2PO4-[aq]',2.15],['H2PO4-[aq]','HPO4--[aq]',7.2],['HPO4--[aq]','PO4---[aq]',12.35]];
+ const buffers=[['Cu++[aq]','CuOH+[aq]',8],['Zn++[aq]','ZnOH+[aq]',9],['Fe+++[aq]','FeOH++[aq]',2.2],['Al+++[aq]','AlOH++[aq]',5],['CH3COOH[aq]','CH3COO-[aq]',4.76],['NH4+[aq]','NH3[aq]',9.25],['HSO4-[aq]','SO4--[aq]',1.99],['HCO3-[aq]','CO3--[aq]',10.33],['H3PO4[aq]','H2PO4-[aq]',2.15],['H2PO4-[aq]','HPO4--[aq]',7.2],['HPO4--[aq]','PO4---[aq]',12.35]];
+ const relevant=buffers.filter(([a,b])=>m[a]||m[b]);
  let lo=-2,hi=16;
  for(let i=0;i<48;i++){
   let p=(hi+lo)/2,delta=d+v.ml*(10**(p-14)-10**(-p));
-  for(const [a,b,pk] of buffers)delta+=((m[a]||0)*10**(p-pk)-(m[b]||0))/(1+10**(p-pk));
+  for(const [a,b,pk] of relevant)delta+=((m[a]||0)*10**(p-pk)-(m[b]||0))/(1+10**(p-pk));
   if(delta>0)hi=p;else lo=p
  }
  return (lo+hi)/2
