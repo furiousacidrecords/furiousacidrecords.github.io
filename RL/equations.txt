@@ -1,0 +1,508 @@
+R|Acid + salt / precipitation|2 AgNO3 + H2SO4 -> Ag2SO4 + 2 HNO3
+R|Acid + salt / precipitation|2 H3PO4 + 3 MgSO4 -> 3 H2SO4 + Mg3(PO4)2
+R|Acid + salt / precipitation|2 H3PO4 + 3 Pb(NO3)2 -> 6 HNO3 + Pb3(PO4)2
+R|Acid + salt / precipitation|2 H3PO4 + 3 ZnSO4 -> 3 H2SO4 + Zn3(PO4)2
+R|Acid + salt / precipitation|2 HCl + Pb(NO3)2 -> 2 HNO3 + PbCl2
+R|Acid + salt / precipitation|3 AgNO3 + H3PO4 -> Ag3PO4 + 3 HNO3
+R|Acid + salt / precipitation|3 Ba(NO3)2 + 2 H3PO4 -> Ba3(PO4)2 + 6 HNO3
+R|Acid + salt / precipitation|3 BaCl2 + 2 H3PO4 -> Ba3(PO4)2 + 6 HCl
+R|Acid + salt / precipitation|3 CoCl2 + 2 H3PO4 -> Co3(PO4)2 + 6 HCl
+R|Acid + salt / precipitation|3 Cu(NO3)2 + 2 H3PO4 -> Cu3(PO4)2 + 6 HNO3
+R|Acid + salt / precipitation|3 CuCl2 + 2 H3PO4 -> Cu3(PO4)2 + 6 HCl
+R|Acid + salt / precipitation|3 CuSO4 + 2 H3PO4 -> Cu3(PO4)2 + 3 H2SO4
+R|Acid + salt / precipitation|3 FeSO4 + 2 H3PO4 -> Fe3(PO4)2 + 3 H2SO4
+R|Acid + salt / precipitation|AgNO3 + HCl -> AgCl + HNO3
+R|Acid + salt / precipitation|Ba(NO3)2 + H2SO4 -> BaSO4 + 2 HNO3
+R|Acid + salt / precipitation|BaCl2 + H2SO4 -> BaSO4 + 2 HCl
+R|Acid + salt / precipitation|Fe(NO3)3 + H3PO4 -> FePO4 + 3 HNO3
+R|Acid + salt / precipitation|H2SO4 + Pb(NO3)2 -> 2 HNO3 + PbSO4
+R|Acid-base neutralization|2 CH3COOH + Ca(OH)2 -> Ca(CH3COO)2 + 2 H2O
+R|Acid-base neutralization|3 Ba(OH)2 + 2 H3PO4 -> Ba3(PO4)2 + 6 H2O
+R|Acid-base neutralization|3 Ca(OH)2 + 2 H3PO4 -> Ca3(PO4)2 + 6 H2O
+R|Acid-base neutralization|Ba(OH)2 + 2 CH3COOH -> Ba(CH3COO)2 + 2 H2O
+R|Acid-base neutralization|Ba(OH)2 + 2 HCl -> BaCl2 + 2 H2O
+R|Acid-base neutralization|Ba(OH)2 + 2 HNO3 -> Ba(NO3)2 + 2 H2O
+R|Acid-base neutralization|Ba(OH)2 + H2SO4 -> BaSO4 + 2 H2O
+R|Acid-base neutralization|CH3COOH + KOH -> CH3COOK + H2O
+R|Acid-base neutralization|CH3COOH + NaOH -> CH3COONa + H2O
+R|Acid-base neutralization|Ca(OH)2 + 2 HCl -> CaCl2 + 2 H2O
+R|Acid-base neutralization|Ca(OH)2 + 2 HNO3 -> Ca(NO3)2 + 2 H2O
+R|Acid-base neutralization|Ca(OH)2 + H2SO4 -> CaSO4 + 2 H2O
+R|Acid-base neutralization|H2SO4 + 2 KOH -> 2 H2O + K2SO4
+R|Acid-base neutralization|H2SO4 + 2 NaOH -> 2 H2O + Na2SO4
+R|Acid-base neutralization|H3PO4 + 3 KOH -> 3 H2O + K3PO4
+R|Acid-base neutralization|H3PO4 + 3 NaOH -> 3 H2O + Na3PO4
+R|Acid-base neutralization|HCl + KOH -> H2O + KCl
+R|Acid-base neutralization|HCl + NaOH -> H2O + NaCl
+R|Acid-base neutralization|HNO3 + KOH -> H2O + KNO3
+R|Acid-base neutralization|HNO3 + NaOH -> H2O + NaNO3
+R|Ammonia acid-base|CH3COOH + NH3 -> CH3COONH4
+R|Ammonia acid-base|H2SO4 + 2 NH3 -> (NH4)2SO4
+R|Ammonia acid-base|H3PO4 + 3 NH3 -> (NH4)3PO4
+R|Ammonia acid-base|HCl + NH3 -> NH4Cl
+R|Base + salt / hydroxide precipitation|2 AgNO3 + Ba(OH)2 -> 2 AgOH + Ba(NO3)2
+R|Base + salt / hydroxide precipitation|2 AgNO3 + Ca(OH)2 -> 2 AgOH + Ca(NO3)2
+R|Base + salt / hydroxide precipitation|2 KOH + MgSO4 -> K2SO4 + Mg(OH)2
+R|Base + salt / hydroxide precipitation|2 KOH + Pb(NO3)2 -> 2 KNO3 + Pb(OH)2
+R|Base + salt / hydroxide precipitation|2 KOH + ZnSO4 -> K2SO4 + Zn(OH)2
+R|Base + salt / hydroxide precipitation|2 NaOH + Pb(NO3)2 -> 2 NaNO3 + Pb(OH)2
+R|Base + salt / hydroxide precipitation|2 NaOH + ZnSO4 -> Na2SO4 + Zn(OH)2
+R|Base + salt / hydroxide precipitation|3 Ba(OH)2 + 2 Fe(NO3)3 -> 3 Ba(NO3)2 + 2 Fe(OH)3
+R|Base + salt / hydroxide precipitation|3 Ca(OH)2 + 2 Fe(NO3)3 -> 3 Ca(NO3)2 + 2 Fe(OH)3
+R|Base + salt / hydroxide precipitation|AgNO3 + KOH -> AgOH + KNO3
+R|Base + salt / hydroxide precipitation|AgNO3 + NaOH -> AgOH + NaNO3
+R|Base + salt / hydroxide precipitation|Ba(OH)2 + CoCl2 -> BaCl2 + Co(OH)2
+R|Base + salt / hydroxide precipitation|Ba(OH)2 + Cu(NO3)2 -> Ba(NO3)2 + Cu(OH)2
+R|Base + salt / hydroxide precipitation|Ba(OH)2 + CuCl2 -> BaCl2 + Cu(OH)2
+R|Base + salt / hydroxide precipitation|Ba(OH)2 + CuSO4 -> BaSO4 + Cu(OH)2
+R|Base + salt / hydroxide precipitation|Ba(OH)2 + FeSO4 -> BaSO4 + Fe(OH)2
+R|Base + salt / hydroxide precipitation|Ba(OH)2 + MgSO4 -> BaSO4 + Mg(OH)2
+R|Base + salt / hydroxide precipitation|Ba(OH)2 + Pb(NO3)2 -> Ba(NO3)2 + Pb(OH)2
+R|Base + salt / hydroxide precipitation|Ba(OH)2 + ZnSO4 -> BaSO4 + Zn(OH)2
+R|Base + salt / hydroxide precipitation|Ca(OH)2 + CoCl2 -> CaCl2 + Co(OH)2
+R|Base + salt / hydroxide precipitation|Ca(OH)2 + Cu(NO3)2 -> Ca(NO3)2 + Cu(OH)2
+R|Base + salt / hydroxide precipitation|Ca(OH)2 + CuCl2 -> CaCl2 + Cu(OH)2
+R|Base + salt / hydroxide precipitation|Ca(OH)2 + CuSO4 -> CaSO4 + Cu(OH)2
+R|Base + salt / hydroxide precipitation|Ca(OH)2 + FeSO4 -> CaSO4 + Fe(OH)2
+R|Base + salt / hydroxide precipitation|Ca(OH)2 + MgSO4 -> CaSO4 + Mg(OH)2
+R|Base + salt / hydroxide precipitation|Ca(OH)2 + Pb(NO3)2 -> Ca(NO3)2 + Pb(OH)2
+R|Base + salt / hydroxide precipitation|Ca(OH)2 + ZnSO4 -> CaSO4 + Zn(OH)2
+R|Base + salt / hydroxide precipitation|CoCl2 + 2 KOH -> Co(OH)2 + 2 KCl
+R|Base + salt / hydroxide precipitation|CoCl2 + 2 NaOH -> Co(OH)2 + 2 NaCl
+R|Base + salt / hydroxide precipitation|Cu(NO3)2 + 2 KOH -> Cu(OH)2 + 2 KNO3
+R|Base + salt / hydroxide precipitation|Cu(NO3)2 + 2 NaOH -> Cu(OH)2 + 2 NaNO3
+R|Base + salt / hydroxide precipitation|CuCl2 + 2 KOH -> Cu(OH)2 + 2 KCl
+R|Base + salt / hydroxide precipitation|CuCl2 + 2 NaOH -> Cu(OH)2 + 2 NaCl
+R|Base + salt / hydroxide precipitation|CuSO4 + 2 KOH -> Cu(OH)2 + K2SO4
+R|Base + salt / hydroxide precipitation|CuSO4 + 2 NaOH -> Cu(OH)2 + Na2SO4
+R|Base + salt / hydroxide precipitation|Fe(NO3)3 + 3 KOH -> Fe(OH)3 + 3 KNO3
+R|Base + salt / hydroxide precipitation|Fe(NO3)3 + 3 NaOH -> Fe(OH)3 + 3 NaNO3
+R|Base + salt / hydroxide precipitation|FeSO4 + 2 KOH -> Fe(OH)2 + K2SO4
+R|Base + salt / hydroxide precipitation|FeSO4 + 2 NaOH -> Fe(OH)2 + Na2SO4
+R|Base + salt / hydroxide precipitation|MgSO4 + 2 NaOH -> Mg(OH)2 + Na2SO4
+R|Carbon dioxide uptake|Ba(OH)2 + CO2 -> BaCO3 + H2O
+R|Carbon dioxide uptake|CO2 + 2 KOH -> H2O + K2CO3
+R|Carbon dioxide uptake|CO2 + 2 NaOH -> H2O + Na2CO3
+R|Carbon dioxide uptake|CO2 + Ca(OH)2 -> CaCO3 + H2O
+R|Carbonate + acid|2 CH3COOH + CaCO3 -> CO2 + Ca(CH3COO)2 + H2O
+R|Carbonate + acid|2 CH3COOH + CuCO3 -> CO2 + Cu(CH3COO)2 + H2O
+R|Carbonate + acid|2 CH3COOH + MgCO3 -> CO2 + H2O + Mg(CH3COO)2
+R|Carbonate + acid|2 CH3COOH + Na2CO3 -> 2 CH3COONa + CO2 + H2O
+R|Carbonate + acid|2 CH3COOH + ZnCO3 -> CO2 + H2O + Zn(CH3COO)2
+R|Carbonate + acid|2 H3PO4 + 3 MgCO3 -> 3 CO2 + 3 H2O + Mg3(PO4)2
+R|Carbonate + acid|2 H3PO4 + 3 Na2CO3 -> 3 CO2 + 3 H2O + 2 Na3PO4
+R|Carbonate + acid|2 H3PO4 + 3 ZnCO3 -> 3 CO2 + 3 H2O + Zn3(PO4)2
+R|Carbonate + acid|2 HCl + MgCO3 -> CO2 + H2O + MgCl2
+R|Carbonate + acid|2 HCl + Na2CO3 -> CO2 + H2O + 2 NaCl
+R|Carbonate + acid|2 HCl + ZnCO3 -> CO2 + H2O + ZnCl2
+R|Carbonate + acid|2 HNO3 + MgCO3 -> CO2 + H2O + Mg(NO3)2
+R|Carbonate + acid|2 HNO3 + Na2CO3 -> CO2 + H2O + 2 NaNO3
+R|Carbonate + acid|2 HNO3 + ZnCO3 -> CO2 + H2O + Zn(NO3)2
+R|Carbonate + acid|3 CaCO3 + 2 H3PO4 -> 3 CO2 + Ca3(PO4)2 + 3 H2O
+R|Carbonate + acid|3 CuCO3 + 2 H3PO4 -> 3 CO2 + Cu3(PO4)2 + 3 H2O
+R|Carbonate + acid|CaCO3 + 2 HCl -> CO2 + CaCl2 + H2O
+R|Carbonate + acid|CaCO3 + 2 HNO3 -> CO2 + Ca(NO3)2 + H2O
+R|Carbonate + acid|CaCO3 + H2SO4 -> CO2 + CaSO4 + H2O
+R|Carbonate + acid|CuCO3 + 2 HCl -> CO2 + CuCl2 + H2O
+R|Carbonate + acid|CuCO3 + 2 HNO3 -> CO2 + Cu(NO3)2 + H2O
+R|Carbonate + acid|CuCO3 + H2SO4 -> CO2 + CuSO4 + H2O
+R|Carbonate + acid|H2SO4 + MgCO3 -> CO2 + H2O + MgSO4
+R|Carbonate + acid|H2SO4 + Na2CO3 -> CO2 + H2O + Na2SO4
+R|Carbonate + acid|H2SO4 + ZnCO3 -> CO2 + H2O + ZnSO4
+R|Carbonate decomposition|CaCO3 -> CO2 + CaO
+R|Carbonate decomposition|CuCO3 -> CO2 + CuO
+R|Carbonate decomposition|MgCO3 -> CO2 + MgO
+R|Carbonate decomposition|ZnCO3 -> CO2 + ZnO
+R|Dehydration (formal)|CuSO4.5H2O -> CuSO4 + 5 H2O
+R|Dehydration (formal)|MgSO4.7H2O -> 7 H2O + MgSO4
+R|Dehydration (formal)|Na3PO4.12H2O -> 12 H2O + Na3PO4
+R|Dehydration (formal)|ZnSO4.7H2O -> 7 H2O + ZnSO4
+R|Double displacement / precipitation|2 AgNO3 + BaCl2 -> 2 AgCl + Ba(NO3)2
+R|Double displacement / precipitation|2 AgNO3 + CoCl2 -> 2 AgCl + Co(NO3)2
+R|Double displacement / precipitation|2 AgNO3 + CuCl2 -> 2 AgCl + Cu(NO3)2
+R|Double displacement / precipitation|2 AgNO3 + CuSO4 -> Ag2SO4 + Cu(NO3)2
+R|Double displacement / precipitation|2 AgNO3 + FeSO4 -> Ag2SO4 + Fe(NO3)2
+R|Double displacement / precipitation|2 AgNO3 + MgSO4 -> Ag2SO4 + Mg(NO3)2
+R|Double displacement / precipitation|2 AgNO3 + Na2CO3 -> Ag2CO3 + 2 NaNO3
+R|Double displacement / precipitation|2 AgNO3 + Na2SO4 -> Ag2SO4 + 2 NaNO3
+R|Double displacement / precipitation|2 AgNO3 + ZnSO4 -> Ag2SO4 + Zn(NO3)2
+R|Double displacement / precipitation|2 Fe(NO3)3 + 3 Na2CO3 -> Fe2(CO3)3 + 6 NaNO3
+R|Double displacement / precipitation|2 KCl + Pb(NO3)2 -> 2 KNO3 + PbCl2
+R|Double displacement / precipitation|2 KI + Pb(NO3)2 -> 2 KNO3 + PbI2
+R|Double displacement / precipitation|2 LiCl + Pb(NO3)2 -> 2 LiNO3 + PbCl2
+R|Double displacement / precipitation|2 NH4Cl + Pb(NO3)2 -> 2 NH4NO3 + PbCl2
+R|Double displacement / precipitation|2 Na3PO4 + 3 Pb(NO3)2 -> 6 NaNO3 + Pb3(PO4)2
+R|Double displacement / precipitation|2 Na3PO4 + 3 ZnSO4 -> 3 Na2SO4 + Zn3(PO4)2
+R|Double displacement / precipitation|2 NaCl + Pb(NO3)2 -> 2 NaNO3 + PbCl2
+R|Double displacement / precipitation|2 NaI + Pb(NO3)2 -> 2 NaNO3 + PbI2
+R|Double displacement / precipitation|3 AgNO3 + Na3PO4 -> Ag3PO4 + 3 NaNO3
+R|Double displacement / precipitation|3 Ba(NO3)2 + 2 Na3PO4 -> Ba3(PO4)2 + 6 NaNO3
+R|Double displacement / precipitation|3 BaCl2 + 2 Na3PO4 -> Ba3(PO4)2 + 6 NaCl
+R|Double displacement / precipitation|3 CoCl2 + 2 Na3PO4 -> Co3(PO4)2 + 6 NaCl
+R|Double displacement / precipitation|3 Cu(NO3)2 + 2 Na3PO4 -> Cu3(PO4)2 + 6 NaNO3
+R|Double displacement / precipitation|3 CuCl2 + 2 Na3PO4 -> Cu3(PO4)2 + 6 NaCl
+R|Double displacement / precipitation|3 CuSO4 + 2 Na3PO4 -> Cu3(PO4)2 + 3 Na2SO4
+R|Double displacement / precipitation|3 FeSO4 + 2 Na3PO4 -> Fe3(PO4)2 + 3 Na2SO4
+R|Double displacement / precipitation|3 MgSO4 + 2 Na3PO4 -> Mg3(PO4)2 + 3 Na2SO4
+R|Double displacement / precipitation|AgNO3 + KCl -> AgCl + KNO3
+R|Double displacement / precipitation|AgNO3 + KI -> AgI + KNO3
+R|Double displacement / precipitation|AgNO3 + LiCl -> AgCl + LiNO3
+R|Double displacement / precipitation|AgNO3 + NH4Cl -> AgCl + NH4NO3
+R|Double displacement / precipitation|AgNO3 + NaCl -> AgCl + NaNO3
+R|Double displacement / precipitation|AgNO3 + NaI -> AgI + NaNO3
+R|Double displacement / precipitation|Ba(NO3)2 + CuSO4 -> BaSO4 + Cu(NO3)2
+R|Double displacement / precipitation|Ba(NO3)2 + FeSO4 -> BaSO4 + Fe(NO3)2
+R|Double displacement / precipitation|Ba(NO3)2 + MgSO4 -> BaSO4 + Mg(NO3)2
+R|Double displacement / precipitation|Ba(NO3)2 + Na2CO3 -> BaCO3 + 2 NaNO3
+R|Double displacement / precipitation|Ba(NO3)2 + Na2SO4 -> BaSO4 + 2 NaNO3
+R|Double displacement / precipitation|Ba(NO3)2 + ZnSO4 -> BaSO4 + Zn(NO3)2
+R|Double displacement / precipitation|BaCl2 + CuSO4 -> BaSO4 + CuCl2
+R|Double displacement / precipitation|BaCl2 + FeSO4 -> BaSO4 + FeCl2
+R|Double displacement / precipitation|BaCl2 + MgSO4 -> BaSO4 + MgCl2
+R|Double displacement / precipitation|BaCl2 + Na2CO3 -> BaCO3 + 2 NaCl
+R|Double displacement / precipitation|BaCl2 + Na2SO4 -> BaSO4 + 2 NaCl
+R|Double displacement / precipitation|BaCl2 + Pb(NO3)2 -> Ba(NO3)2 + PbCl2
+R|Double displacement / precipitation|BaCl2 + ZnSO4 -> BaSO4 + ZnCl2
+R|Double displacement / precipitation|CoCl2 + Na2CO3 -> CoCO3 + 2 NaCl
+R|Double displacement / precipitation|CoCl2 + Pb(NO3)2 -> Co(NO3)2 + PbCl2
+R|Double displacement / precipitation|Cu(NO3)2 + 2 KI -> CuI2 + 2 KNO3
+R|Double displacement / precipitation|Cu(NO3)2 + 2 NaI -> CuI2 + 2 NaNO3
+R|Double displacement / precipitation|Cu(NO3)2 + Na2CO3 -> CuCO3 + 2 NaNO3
+R|Double displacement / precipitation|CuCl2 + 2 KI -> CuI2 + 2 KCl
+R|Double displacement / precipitation|CuCl2 + 2 NaI -> CuI2 + 2 NaCl
+R|Double displacement / precipitation|CuCl2 + Na2CO3 -> CuCO3 + 2 NaCl
+R|Double displacement / precipitation|CuCl2 + Pb(NO3)2 -> Cu(NO3)2 + PbCl2
+R|Double displacement / precipitation|CuSO4 + 2 KI -> CuI2 + K2SO4
+R|Double displacement / precipitation|CuSO4 + 2 NaI -> CuI2 + Na2SO4
+R|Double displacement / precipitation|CuSO4 + Na2CO3 -> CuCO3 + Na2SO4
+R|Double displacement / precipitation|CuSO4 + Pb(NO3)2 -> Cu(NO3)2 + PbSO4
+R|Double displacement / precipitation|Fe(NO3)3 + Na3PO4 -> FePO4 + 3 NaNO3
+R|Double displacement / precipitation|FeSO4 + Na2CO3 -> FeCO3 + Na2SO4
+R|Double displacement / precipitation|FeSO4 + Pb(NO3)2 -> Fe(NO3)2 + PbSO4
+R|Double displacement / precipitation|MgSO4 + Na2CO3 -> MgCO3 + Na2SO4
+R|Double displacement / precipitation|MgSO4 + Pb(NO3)2 -> Mg(NO3)2 + PbSO4
+R|Double displacement / precipitation|Na2CO3 + Pb(NO3)2 -> 2 NaNO3 + PbCO3
+R|Double displacement / precipitation|Na2CO3 + ZnSO4 -> Na2SO4 + ZnCO3
+R|Double displacement / precipitation|Na2SO4 + Pb(NO3)2 -> 2 NaNO3 + PbSO4
+R|Double displacement / precipitation|Pb(NO3)2 + ZnSO4 -> PbSO4 + Zn(NO3)2
+R|Hydration (formal)|12 H2O + Na3PO4 -> Na3PO4.12H2O
+R|Hydration (formal)|7 H2O + MgSO4 -> MgSO4.7H2O
+R|Hydration (formal)|7 H2O + ZnSO4 -> ZnSO4.7H2O
+R|Hydration (formal)|CuSO4 + 5 H2O -> CuSO4.5H2O
+R|Hydrogencarbonate + acid|CH3COOH + NaHCO3 -> CH3COONa + CO2 + H2O
+R|Hydrogencarbonate + acid|H2SO4 + 2 NaHCO3 -> 2 CO2 + 2 H2O + Na2SO4
+R|Hydrogencarbonate + acid|H3PO4 + 3 NaHCO3 -> 3 CO2 + 3 H2O + Na3PO4
+R|Hydrogencarbonate + acid|HCl + NaHCO3 -> CO2 + H2O + NaCl
+R|Hydrogencarbonate + acid|HNO3 + NaHCO3 -> CO2 + H2O + NaNO3
+R|Iodometry|I2 + 2 Na2S2O3 -> Na2S4O6 + 2 NaI
+R|Metal + nonoxidizing acid|2 Al + 2 H3PO4 -> 2 AlPO4 + 3 H2
+R|Metal + nonoxidizing acid|2 Al + 3 H2SO4 -> Al2(SO4)3 + 3 H2
+R|Metal + nonoxidizing acid|2 Al + 6 CH3COOH -> 2 Al(CH3COO)3 + 3 H2
+R|Metal + nonoxidizing acid|2 Al + 6 HCl -> 2 AlCl3 + 3 H2
+R|Metal + nonoxidizing acid|2 CH3COOH + Fe -> Fe(CH3COO)2 + H2
+R|Metal + nonoxidizing acid|2 CH3COOH + Mg -> H2 + Mg(CH3COO)2
+R|Metal + nonoxidizing acid|2 CH3COOH + Zn -> H2 + Zn(CH3COO)2
+R|Metal + nonoxidizing acid|2 H3PO4 + 3 Mg -> 3 H2 + Mg3(PO4)2
+R|Metal + nonoxidizing acid|2 H3PO4 + 3 Zn -> 3 H2 + Zn3(PO4)2
+R|Metal + nonoxidizing acid|2 HCl + Mg -> H2 + MgCl2
+R|Metal + nonoxidizing acid|2 HCl + Zn -> H2 + ZnCl2
+R|Metal + nonoxidizing acid|3 Fe + 2 H3PO4 -> Fe3(PO4)2 + 3 H2
+R|Metal + nonoxidizing acid|Fe + 2 HCl -> FeCl2 + H2
+R|Metal + nonoxidizing acid|Fe + H2SO4 -> FeSO4 + H2
+R|Metal + nonoxidizing acid|H2SO4 + Mg -> H2 + MgSO4
+R|Metal + nonoxidizing acid|H2SO4 + Zn -> H2 + ZnSO4
+R|Metal oxidation|2 Cu + O2 -> 2 CuO
+R|Metal oxidation|2 Mg + O2 -> 2 MgO
+R|Metal oxidation|4 Al + 3 O2 -> 2 Al2O3
+R|Metal oxidation|4 Fe + 3 O2 -> 2 Fe2O3
+R|Metal oxidation|O2 + 2 Pb -> 2 PbO
+R|Metal oxidation|O2 + 2 Zn -> 2 ZnO
+R|Metal oxide + acid|2 CH3COOH + CaO -> Ca(CH3COO)2 + H2O
+R|Metal oxide + acid|2 CH3COOH + CuO -> Cu(CH3COO)2 + H2O
+R|Metal oxide + acid|2 CH3COOH + HgO -> H2O + Hg(CH3COO)2
+R|Metal oxide + acid|2 CH3COOH + MgO -> H2O + Mg(CH3COO)2
+R|Metal oxide + acid|2 CH3COOH + PbO -> H2O + Pb(CH3COO)2
+R|Metal oxide + acid|2 CH3COOH + ZnO -> H2O + Zn(CH3COO)2
+R|Metal oxide + acid|2 H3PO4 + 3 HgO -> 3 H2O + Hg3(PO4)2
+R|Metal oxide + acid|2 H3PO4 + 3 MgO -> 3 H2O + Mg3(PO4)2
+R|Metal oxide + acid|2 H3PO4 + 3 PbO -> 3 H2O + Pb3(PO4)2
+R|Metal oxide + acid|2 H3PO4 + 3 ZnO -> 3 H2O + Zn3(PO4)2
+R|Metal oxide + acid|2 HCl + HgO -> H2O + HgCl2
+R|Metal oxide + acid|2 HCl + MgO -> H2O + MgCl2
+R|Metal oxide + acid|2 HCl + PbO -> H2O + PbCl2
+R|Metal oxide + acid|2 HCl + ZnO -> H2O + ZnCl2
+R|Metal oxide + acid|2 HNO3 + HgO -> H2O + Hg(NO3)2
+R|Metal oxide + acid|2 HNO3 + MgO -> H2O + Mg(NO3)2
+R|Metal oxide + acid|2 HNO3 + PbO -> H2O + Pb(NO3)2
+R|Metal oxide + acid|2 HNO3 + ZnO -> H2O + Zn(NO3)2
+R|Metal oxide + acid|3 Ag2O + 2 H3PO4 -> 2 Ag3PO4 + 3 H2O
+R|Metal oxide + acid|3 CaO + 2 H3PO4 -> Ca3(PO4)2 + 3 H2O
+R|Metal oxide + acid|3 CuO + 2 H3PO4 -> Cu3(PO4)2 + 3 H2O
+R|Metal oxide + acid|6 CH3COOH + Fe2O3 -> 2 Fe(CH3COO)3 + 3 H2O
+R|Metal oxide + acid|Ag2O + 2 CH3COOH -> 2 CH3COOAg + H2O
+R|Metal oxide + acid|Ag2O + 2 HCl -> 2 AgCl + H2O
+R|Metal oxide + acid|Ag2O + 2 HNO3 -> 2 AgNO3 + H2O
+R|Metal oxide + acid|Ag2O + H2SO4 -> Ag2SO4 + H2O
+R|Metal oxide + acid|Al2O3 + 2 H3PO4 -> 2 AlPO4 + 3 H2O
+R|Metal oxide + acid|Al2O3 + 3 H2SO4 -> Al2(SO4)3 + 3 H2O
+R|Metal oxide + acid|Al2O3 + 6 CH3COOH -> 2 Al(CH3COO)3 + 3 H2O
+R|Metal oxide + acid|Al2O3 + 6 HCl -> 2 AlCl3 + 3 H2O
+R|Metal oxide + acid|Al2O3 + 6 HNO3 -> 2 Al(NO3)3 + 3 H2O
+R|Metal oxide + acid|CaO + 2 HCl -> CaCl2 + H2O
+R|Metal oxide + acid|CaO + 2 HNO3 -> Ca(NO3)2 + H2O
+R|Metal oxide + acid|CaO + H2SO4 -> CaSO4 + H2O
+R|Metal oxide + acid|CuO + 2 HCl -> CuCl2 + H2O
+R|Metal oxide + acid|CuO + 2 HNO3 -> Cu(NO3)2 + H2O
+R|Metal oxide + acid|CuO + H2SO4 -> CuSO4 + H2O
+R|Metal oxide + acid|Fe2O3 + 2 H3PO4 -> 2 FePO4 + 3 H2O
+R|Metal oxide + acid|Fe2O3 + 3 H2SO4 -> Fe2(SO4)3 + 3 H2O
+R|Metal oxide + acid|Fe2O3 + 6 HCl -> 2 FeCl3 + 3 H2O
+R|Metal oxide + acid|Fe2O3 + 6 HNO3 -> 2 Fe(NO3)3 + 3 H2O
+R|Metal oxide + acid|H2SO4 + HgO -> H2O + HgSO4
+R|Metal oxide + acid|H2SO4 + MgO -> H2O + MgSO4
+R|Metal oxide + acid|H2SO4 + PbO -> H2O + PbSO4
+R|Metal oxide + acid|H2SO4 + ZnO -> H2O + ZnSO4
+R|Other textbook transformation|2 H2O2 -> 2 H2O + O2
+R|Other textbook transformation|CO2 + H2O + Na2CO3 -> 2 NaHCO3
+R|Other textbook transformation|CaO + H2O -> Ca(OH)2
+R|Partial neutralization|H2SO4 + KOH -> H2O + KHSO4
+R|Partial neutralization|H2SO4 + NaOH -> H2O + NaHSO4
+R|Partial neutralization|H3PO4 + 2 KOH -> 2 H2O + K2HPO4
+R|Partial neutralization|H3PO4 + 2 NaOH -> 2 H2O + Na2HPO4
+R|Partial neutralization|H3PO4 + KOH -> H2O + KH2PO4
+R|Partial neutralization|H3PO4 + NaOH -> H2O + NaH2PO4
+R|Single displacement|2 AgNO3 + Cu -> 2 Ag + Cu(NO3)2
+R|Single displacement|2 AgNO3 + Fe -> 2 Ag + Fe(NO3)2
+R|Single displacement|2 AgNO3 + Mg -> 2 Ag + Mg(NO3)2
+R|Single displacement|2 AgNO3 + Pb -> 2 Ag + Pb(NO3)2
+R|Single displacement|2 AgNO3 + Zn -> 2 Ag + Zn(NO3)2
+R|Single displacement|2 Al + 3 Cu(NO3)2 -> 2 Al(NO3)3 + 3 Cu
+R|Single displacement|2 Al + 3 CuSO4 -> Al2(SO4)3 + 3 Cu
+R|Single displacement|2 Al + 3 FeSO4 -> Al2(SO4)3 + 3 Fe
+R|Single displacement|2 Al + 3 Pb(NO3)2 -> 2 Al(NO3)3 + 3 Pb
+R|Single displacement|2 Al + 3 ZnSO4 -> Al2(SO4)3 + 3 Zn
+R|Single displacement|3 AgNO3 + Al -> 3 Ag + Al(NO3)3
+R|Single displacement|CoCl2 + Fe -> Co + FeCl2
+R|Single displacement|CoCl2 + Mg -> Co + MgCl2
+R|Single displacement|CoCl2 + Zn -> Co + ZnCl2
+R|Single displacement|Cu(NO3)2 + Fe -> Cu + Fe(NO3)2
+R|Single displacement|Cu(NO3)2 + Mg -> Cu + Mg(NO3)2
+R|Single displacement|Cu(NO3)2 + Pb -> Cu + Pb(NO3)2
+R|Single displacement|Cu(NO3)2 + Zn -> Cu + Zn(NO3)2
+R|Single displacement|CuCl2 + Fe -> Cu + FeCl2
+R|Single displacement|CuCl2 + Mg -> Cu + MgCl2
+R|Single displacement|CuCl2 + Pb -> Cu + PbCl2
+R|Single displacement|CuCl2 + Zn -> Cu + ZnCl2
+R|Single displacement|CuSO4 + Fe -> Cu + FeSO4
+R|Single displacement|CuSO4 + Mg -> Cu + MgSO4
+R|Single displacement|CuSO4 + Pb -> Cu + PbSO4
+R|Single displacement|CuSO4 + Zn -> Cu + ZnSO4
+R|Single displacement|Fe + Pb(NO3)2 -> Fe(NO3)2 + Pb
+R|Single displacement|FeSO4 + Mg -> Fe + MgSO4
+R|Single displacement|FeSO4 + Zn -> Fe + ZnSO4
+R|Single displacement|Mg + Pb(NO3)2 -> Mg(NO3)2 + Pb
+R|Single displacement|Mg + ZnSO4 -> MgSO4 + Zn
+R|Single displacement|Pb(NO3)2 + Zn -> Pb + Zn(NO3)2
+F|Formal conservation candidate|2 Ag + 2 HCl -> 2 AgCl + H2
+F|Formal conservation candidate|2 Ag + 2 HNO3 -> 2 AgNO3 + H2
+F|Formal conservation candidate|2 Ag + CuCl2 -> 2 AgCl + Cu
+F|Formal conservation candidate|2 Ag + H2O -> Ag2O + H2
+F|Formal conservation candidate|2 Ag + Na2SO4 -> Ag2O + Na2SO3
+F|Formal conservation candidate|2 Ag2O -> 4 Ag + O2
+F|Formal conservation candidate|2 AgCl + Ba(NO3)2 -> 2 AgNO3 + BaCl2
+F|Formal conservation candidate|2 AgCl + Cu(NO3)2 -> 2 AgNO3 + CuCl2
+F|Formal conservation candidate|2 Al + 3 H2O -> Al2O3 + 3 H2
+F|Formal conservation candidate|2 Al + 3 Na2SO4 -> Al2O3 + 3 Na2SO3
+F|Formal conservation candidate|2 Al2O3 -> 4 Al + 3 O2
+F|Formal conservation candidate|2 CH3COOH + Na2SO4 -> 2 CH3COONa + H2SO4
+F|Formal conservation candidate|2 CuO -> 2 Cu + O2
+F|Formal conservation candidate|2 Fe + 3 H2O -> Fe2O3 + 3 H2
+F|Formal conservation candidate|2 Fe + 3 Na2SO4 -> Fe2O3 + 3 Na2SO3
+F|Formal conservation candidate|2 Fe + 6 HNO3 -> 2 Fe(NO3)3 + 3 H2
+F|Formal conservation candidate|2 Fe(NO3)3 + 3 H2O -> Fe2O3 + 6 HNO3
+F|Formal conservation candidate|2 Fe(NO3)3 + 3 PbO -> Fe2O3 + 3 Pb(NO3)2
+F|Formal conservation candidate|2 Fe2O3 -> 4 Fe + 3 O2
+F|Formal conservation candidate|2 H2 + 2 HNO3 -> 2 NH3 + 3 O2
+F|Formal conservation candidate|2 H2O + Na2SO4 -> H2SO4 + 2 NaOH
+F|Formal conservation candidate|2 H2O -> 2 H2 + O2
+F|Formal conservation candidate|2 HgO -> 2 Hg + O2
+F|Formal conservation candidate|2 MgO -> 2 Mg + O2
+F|Formal conservation candidate|2 NH3 -> 3 H2 + N2
+F|Formal conservation candidate|2 Na2SO4 -> 2 Na2SO3 + O2
+F|Formal conservation candidate|2 NaHSO4 -> H2SO4 + Na2SO4
+F|Formal conservation candidate|2 PbO -> O2 + 2 Pb
+F|Formal conservation candidate|2 ZnO -> O2 + 2 Zn
+F|Formal conservation candidate|3 Ag2O + 2 Fe(NO3)3 -> 6 AgNO3 + Fe2O3
+F|Formal conservation candidate|3 CH3COOH + 2 Na2CO3 -> 4 CH3COONa + 2 O2
+F|Formal conservation candidate|3 CH3COOH + Na3PO4 -> 3 CH3COONa + H3PO4
+F|Formal conservation candidate|3 Cu(NO3)2 + Fe2O3 -> 3 CuO + 2 Fe(NO3)3
+F|Formal conservation candidate|3 H2O + Na3PO4 -> H3PO4 + 3 NaOH
+F|Formal conservation candidate|3 H2SO4 + 2 Na3PO4 -> 2 H3PO4 + 3 Na2SO4
+F|Formal conservation candidate|3 H2SO4 + Na3PO4 -> H3PO4 + 3 NaHSO4
+F|Formal conservation candidate|4 Cu + FeSO4 -> 4 CuO + FeS
+F|Formal conservation candidate|4 Cu + ZnSO4 -> 4 CuO + ZnS
+F|Formal conservation candidate|4 H2 + 2 NaHSO4 -> 5 H2O + Na2S2O3
+F|Formal conservation candidate|4 H2 + HNO3 -> 3 H2O + NH3
+F|Formal conservation candidate|4 H2 + ZnSO4 -> 4 H2O + ZnS
+F|Formal conservation candidate|4 Hg + ZnSO4 -> 4 HgO + ZnS
+F|Formal conservation candidate|4 Mg + ZnSO4 -> 4 MgO + ZnS
+F|Formal conservation candidate|4 Na2SO3 + ZnSO4 -> 4 Na2SO4 + ZnS
+F|Formal conservation candidate|4 Pb + ZnSO4 -> 4 PbO + ZnS
+F|Formal conservation candidate|4 Zn + ZnSO4 -> 4 ZnO + ZnS
+F|Formal conservation candidate|5 H2 + 2 HNO3 -> 6 H2O + N2
+F|Formal conservation candidate|6 H2O + 2 N2 -> 4 NH3 + 3 O2
+F|Formal conservation candidate|Ag2O + Cu(NO3)2 -> 2 AgNO3 + CuO
+F|Formal conservation candidate|Ag2O + CuCl2 -> 2 AgCl + CuO
+F|Formal conservation candidate|Ag2O + Pb(NO3)2 -> 2 AgNO3 + PbO
+F|Formal conservation candidate|AgCl + HNO3 -> AgNO3 + HCl
+F|Formal conservation candidate|AgCl + KNO3 -> AgNO3 + KCl
+F|Formal conservation candidate|AgCl + LiNO3 -> AgNO3 + LiCl
+F|Formal conservation candidate|AgCl + NaNO3 -> AgNO3 + NaCl
+F|Formal conservation candidate|Ba(NO3)2 + 2 H2O -> Ba(OH)2 + 2 HNO3
+F|Formal conservation candidate|Ba(NO3)2 + 2 HCl -> BaCl2 + 2 HNO3
+F|Formal conservation candidate|Ba(NO3)2 + 2 KCl -> BaCl2 + 2 KNO3
+F|Formal conservation candidate|Ba(NO3)2 + 2 KOH -> Ba(OH)2 + 2 KNO3
+F|Formal conservation candidate|Ba(NO3)2 + 2 LiCl -> BaCl2 + 2 LiNO3
+F|Formal conservation candidate|Ba(NO3)2 + 2 NaCl -> BaCl2 + 2 NaNO3
+F|Formal conservation candidate|Ba(NO3)2 + 2 NaOH -> Ba(OH)2 + 2 NaNO3
+F|Formal conservation candidate|Ba(NO3)2 + CuCl2 -> BaCl2 + Cu(NO3)2
+F|Formal conservation candidate|Ba(OH)2 + 2 KCl -> BaCl2 + 2 KOH
+F|Formal conservation candidate|Ba(OH)2 + 2 NaCl -> BaCl2 + 2 NaOH
+F|Formal conservation candidate|CH3COOH + 2 Ca(OH)2 -> 2 CaCO3 + 4 H2
+F|Formal conservation candidate|CH3COOH + 2 H2O -> 2 CO2 + 4 H2
+F|Formal conservation candidate|CH3COOH + 2 NaHCO3 -> 2 CH3COONa + 2 O2
+F|Formal conservation candidate|CH3COOH + 2 O2 -> 2 CO2 + 2 H2O
+F|Formal conservation candidate|CH3COOH + 4 NaOH -> 4 H2 + 2 Na2CO3
+F|Formal conservation candidate|CH3COOH + Na2CO3 -> CH3COONa + NaHCO3
+F|Formal conservation candidate|CH3COOH + Na2SO4 -> CH3COONa + NaHSO4
+F|Formal conservation candidate|CH3COOH + NaCl -> CH3COONa + HCl
+F|Formal conservation candidate|CH3COOH + NaHSO4 -> CH3COONa + H2SO4
+F|Formal conservation candidate|CH3COOH + NaNO3 -> CH3COONa + HNO3
+F|Formal conservation candidate|CH3COOH + O2 -> 2 CO2 + 2 H2
+F|Formal conservation candidate|Ca(OH)2 + Na2CO3 -> CaCO3 + 2 NaOH
+F|Formal conservation candidate|Ca(OH)2 -> CaO + H2O
+F|Formal conservation candidate|CaCO3 + CuO -> CaO + CuCO3
+F|Formal conservation candidate|CaCO3 + MgO -> CaO + MgCO3
+F|Formal conservation candidate|CaCO3 + NaOH -> CaO + NaHCO3
+F|Formal conservation candidate|CaCO3 + ZnO -> CaO + ZnCO3
+F|Formal conservation candidate|Cu + 2 HCl -> CuCl2 + H2
+F|Formal conservation candidate|Cu + 2 HNO3 -> Cu(NO3)2 + H2
+F|Formal conservation candidate|Cu + FeSO4 -> CuSO4 + Fe
+F|Formal conservation candidate|Cu + H2O -> CuO + H2
+F|Formal conservation candidate|Cu + H2SO4 -> CuSO4 + H2
+F|Formal conservation candidate|Cu + MgCO3 -> CuCO3 + Mg
+F|Formal conservation candidate|Cu + MgSO4 -> CuSO4 + Mg
+F|Formal conservation candidate|Cu + Na2SO4 -> CuO + Na2SO3
+F|Formal conservation candidate|Cu + ZnCO3 -> CuCO3 + Zn
+F|Formal conservation candidate|Cu + ZnSO4 -> CuSO4 + Zn
+F|Formal conservation candidate|Cu(NO3)2 + 2 HCl -> CuCl2 + 2 HNO3
+F|Formal conservation candidate|Cu(NO3)2 + 2 KCl -> CuCl2 + 2 KNO3
+F|Formal conservation candidate|Cu(NO3)2 + 2 LiCl -> CuCl2 + 2 LiNO3
+F|Formal conservation candidate|Cu(NO3)2 + 2 NaCl -> CuCl2 + 2 NaNO3
+F|Formal conservation candidate|Cu(NO3)2 + H2O -> CuO + 2 HNO3
+F|Formal conservation candidate|Cu(NO3)2 + H2SO4 -> CuSO4 + 2 HNO3
+F|Formal conservation candidate|Cu(NO3)2 + Na2SO4 -> CuSO4 + 2 NaNO3
+F|Formal conservation candidate|Cu(NO3)2 + PbO -> CuO + Pb(NO3)2
+F|Formal conservation candidate|CuCO3 + 2 NaCl -> CuCl2 + Na2CO3
+F|Formal conservation candidate|CuCO3 + MgO -> CuO + MgCO3
+F|Formal conservation candidate|CuCO3 + MgSO4 -> CuSO4 + MgCO3
+F|Formal conservation candidate|CuCO3 + Na2SO4 -> CuSO4 + Na2CO3
+F|Formal conservation candidate|CuCO3 + NaHSO4 -> CuSO4 + NaHCO3
+F|Formal conservation candidate|CuCO3 + NaOH -> CuO + NaHCO3
+F|Formal conservation candidate|CuCO3 + ZnO -> CuO + ZnCO3
+F|Formal conservation candidate|CuCO3 + ZnSO4 -> CuSO4 + ZnCO3
+F|Formal conservation candidate|CuCl2 + H2O -> CuO + 2 HCl
+F|Formal conservation candidate|CuCl2 + H2SO4 -> CuSO4 + 2 HCl
+F|Formal conservation candidate|CuCl2 + Na2SO4 -> CuSO4 + 2 NaCl
+F|Formal conservation candidate|CuO + MgSO4 -> CuSO4 + MgO
+F|Formal conservation candidate|CuO + NaHSO4 -> CuSO4 + NaOH
+F|Formal conservation candidate|CuO + ZnSO4 -> CuSO4 + ZnO
+F|Formal conservation candidate|Fe + HgS -> FeS + Hg
+F|Formal conservation candidate|Fe + MgSO4 -> FeSO4 + Mg
+F|Formal conservation candidate|Fe + Na2S2O3 -> FeS + Na2SO3
+F|Formal conservation candidate|Fe + PbS -> FeS + Pb
+F|Formal conservation candidate|Fe + ZnS -> FeS + Zn
+F|Formal conservation candidate|Fe + ZnSO4 -> FeSO4 + Zn
+F|Formal conservation candidate|FeS + 4 H2O -> FeSO4 + 4 H2
+F|Formal conservation candidate|FeS + 4 HgO -> FeSO4 + 4 Hg
+F|Formal conservation candidate|FeS + 4 MgO -> FeSO4 + 4 Mg
+F|Formal conservation candidate|FeS + 4 Na2SO4 -> FeSO4 + 4 Na2SO3
+F|Formal conservation candidate|FeS + 4 PbO -> FeSO4 + 4 Pb
+F|Formal conservation candidate|FeS + 4 ZnO -> FeSO4 + 4 Zn
+F|Formal conservation candidate|FeS + ZnSO4 -> FeSO4 + ZnS
+F|Formal conservation candidate|FeSO4 -> FeS + 2 O2
+F|Formal conservation candidate|H2 + HgO -> H2O + Hg
+F|Formal conservation candidate|H2 + MgO -> H2O + Mg
+F|Formal conservation candidate|H2 + MgSO4 -> H2SO4 + Mg
+F|Formal conservation candidate|H2 + Na2SO4 -> H2O + Na2SO3
+F|Formal conservation candidate|H2 + Pb(NO3)2 -> 2 HNO3 + Pb
+F|Formal conservation candidate|H2 + PbO -> H2O + Pb
+F|Formal conservation candidate|H2 + ZnO -> H2O + Zn
+F|Formal conservation candidate|H2 + ZnSO4 -> H2SO4 + Zn
+F|Formal conservation candidate|H2O + HNO3 -> NH3 + 2 O2
+F|Formal conservation candidate|H2O + KCl -> HCl + KOH
+F|Formal conservation candidate|H2O + KNO3 -> HNO3 + KOH
+F|Formal conservation candidate|H2O + MgSO4 -> H2SO4 + MgO
+F|Formal conservation candidate|H2O + Na2CO3 -> NaHCO3 + NaOH
+F|Formal conservation candidate|H2O + Na2SO4 -> NaHSO4 + NaOH
+F|Formal conservation candidate|H2O + NaCl -> HCl + NaOH
+F|Formal conservation candidate|H2O + NaHSO4 -> H2SO4 + NaOH
+F|Formal conservation candidate|H2O + NaNO3 -> HNO3 + NaOH
+F|Formal conservation candidate|H2O + Pb(NO3)2 -> 2 HNO3 + PbO
+F|Formal conservation candidate|H2O + ZnSO4 -> H2SO4 + ZnO
+F|Formal conservation candidate|H2SO4 + 2 Na2CO3 -> Na2SO4 + 2 NaHCO3
+F|Formal conservation candidate|H2SO4 + 2 NaCl -> 2 HCl + Na2SO4
+F|Formal conservation candidate|H2SO4 + 2 NaNO3 -> 2 HNO3 + Na2SO4
+F|Formal conservation candidate|H2SO4 + Na2CO3 -> NaHCO3 + NaHSO4
+F|Formal conservation candidate|H2SO4 + NaCl -> HCl + NaHSO4
+F|Formal conservation candidate|H2SO4 + NaNO3 -> HNO3 + NaHSO4
+F|Formal conservation candidate|H3PO4 + 3 Na2CO3 -> Na3PO4 + 3 NaHCO3
+F|Formal conservation candidate|H3PO4 + 3 Na2SO4 -> Na3PO4 + 3 NaHSO4
+F|Formal conservation candidate|H3PO4 + 3 NaCl -> 3 HCl + Na3PO4
+F|Formal conservation candidate|H3PO4 + 3 NaNO3 -> 3 HNO3 + Na3PO4
+F|Formal conservation candidate|HCl + KNO3 -> HNO3 + KCl
+F|Formal conservation candidate|HCl + LiNO3 -> HNO3 + LiCl
+F|Formal conservation candidate|HCl + Na2CO3 -> NaCl + NaHCO3
+F|Formal conservation candidate|HCl + Na2SO4 -> NaCl + NaHSO4
+F|Formal conservation candidate|HCl + NaNO3 -> HNO3 + NaCl
+F|Formal conservation candidate|HNO3 + Na2CO3 -> NaHCO3 + NaNO3
+F|Formal conservation candidate|HNO3 + Na2SO4 -> NaHSO4 + NaNO3
+F|Formal conservation candidate|Hg + Na2S2O3 -> HgS + Na2SO3
+F|Formal conservation candidate|Hg + Na2SO4 -> HgO + Na2SO3
+F|Formal conservation candidate|Hg + PbS -> HgS + Pb
+F|Formal conservation candidate|Hg + ZnS -> HgS + Zn
+F|Formal conservation candidate|HgO + Na2S2O3 -> HgS + Na2SO4
+F|Formal conservation candidate|HgO + PbS -> HgS + PbO
+F|Formal conservation candidate|HgO + ZnS -> HgS + ZnO
+F|Formal conservation candidate|KCl + LiNO3 -> KNO3 + LiCl
+F|Formal conservation candidate|KCl + NaI -> KI + NaCl
+F|Formal conservation candidate|KCl + NaNO3 -> KNO3 + NaCl
+F|Formal conservation candidate|KCl + NaOH -> KOH + NaCl
+F|Formal conservation candidate|KI + NaNO3 -> KNO3 + NaI
+F|Formal conservation candidate|KI + NaOH -> KOH + NaI
+F|Formal conservation candidate|KNO3 + NaOH -> KOH + NaNO3
+F|Formal conservation candidate|LiCl + NaNO3 -> LiNO3 + NaCl
+F|Formal conservation candidate|Mg + Na2SO4 -> MgO + Na2SO3
+F|Formal conservation candidate|Mg + ZnCO3 -> MgCO3 + Zn
+F|Formal conservation candidate|MgCO3 + Na2SO4 -> MgSO4 + Na2CO3
+F|Formal conservation candidate|MgCO3 + NaHSO4 -> MgSO4 + NaHCO3
+F|Formal conservation candidate|MgCO3 + NaOH -> MgO + NaHCO3
+F|Formal conservation candidate|MgCO3 + ZnO -> MgO + ZnCO3
+F|Formal conservation candidate|MgCO3 + ZnSO4 -> MgSO4 + ZnCO3
+F|Formal conservation candidate|MgO + NaHSO4 -> MgSO4 + NaOH
+F|Formal conservation candidate|MgO + ZnSO4 -> MgSO4 + ZnO
+F|Formal conservation candidate|NH4Cl -> HCl + NH3
+F|Formal conservation candidate|Na2CO3 + NaHSO4 -> Na2SO4 + NaHCO3
+F|Formal conservation candidate|Na2S2O3 + Pb -> Na2SO3 + PbS
+F|Formal conservation candidate|Na2S2O3 + PbO -> Na2SO4 + PbS
+F|Formal conservation candidate|Na2S2O3 + Zn -> Na2SO3 + ZnS
+F|Formal conservation candidate|Na2S2O3 + ZnO -> Na2SO4 + ZnS
+F|Formal conservation candidate|Na2SO3 + PbO -> Na2SO4 + Pb
+F|Formal conservation candidate|Na2SO3 + ZnO -> Na2SO4 + Zn
+F|Formal conservation candidate|NaHCO3 + ZnO -> NaOH + ZnCO3
+F|Formal conservation candidate|NaHCO3 + ZnSO4 -> NaHSO4 + ZnCO3
+F|Formal conservation candidate|NaHCO3 -> CO2 + NaOH
+F|Formal conservation candidate|NaHSO4 + ZnO -> NaOH + ZnSO4
+F|Formal conservation candidate|Pb + ZnS -> PbS + Zn
+F|Formal conservation candidate|PbO + ZnS -> PbS + ZnO
+F|Formal conservation candidate|ZnSO4 -> 2 O2 + ZnS
