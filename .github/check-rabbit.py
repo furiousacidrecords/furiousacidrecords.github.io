@@ -10,7 +10,6 @@ with sync_playwright() as pw:
         p.wait_for_selector('#V2')
         print(p.locator('#bench').inner_text())
         import base64
-        print("PREVIEW_"+str(width)+"_"+base64.b64encode(p.screenshot(type="jpeg",quality=48)).decode()+"_END",flush=True)
         p.locator('#V2').drag_to(p.locator('#V1'))
         p.fill('#ml','20')
         p.click('#go')
@@ -57,3 +56,24 @@ with sync_playwright() as pw:
     p.click('#launch-lab')
     p.frame_locator('#running-lab').locator('#V1').wait_for()
     print('Launcher passed')
+    p.close()
+    for width in (1280,390):
+        p=b.new_page(viewport={'width':width,'height':760},has_touch=width==390,is_mobile=width==390)
+        p.set_default_timeout(13000)
+        p.goto('https://furiousacid.com/rabbitchemistry/',wait_until='domcontentloaded')
+        print(p.url, p.title(),flush=True)
+        p.locator('a[href="/RL/classic.html"]').wait_for()
+        p.click('#launch-lab')
+        lab=p.frame_locator('#running-lab')
+        lab.locator('#V1').wait_for()
+        if width==390:
+            lab.locator('#V2').tap()
+            lab.locator('#inspectToggle').tap()
+            lab.locator('#pour').tap()
+        else:
+            lab.locator('#V2').drag_to(lab.locator('#V1'))
+        lab.locator('#ml').fill('20')
+        lab.locator('#go').click()
+        assert 'Cu(OH)2' in lab.locator('#contents').text_content()
+        print('Production transfer passed',width,flush=True)
+        p.close()
