@@ -1,0 +1,155 @@
+Metals|Powders & Liquids|Lithium|Li|6.94
+Metals|Powders & Liquids|Magnesium|Mg|24.31
+Metals|Powders & Liquids|Magnesium ribbon|Mg|24.31
+Metals|Powders & Liquids|Aluminum|Al|26.98
+Metals|Powders & Liquids|Zinc|Zn|65.38
+Metals|Powders & Liquids|Iron|Fe|55.85
+Metals|Powders & Liquids|Lead|Pb|207.20
+Metals|Powders & Liquids|Copper|Cu|63.55
+Metals|Powders & Liquids|Silver|Ag|107.87
+Metals|Powders & Liquids|Mercury|Hg|200.59
+Metals|Powders & Liquids|Gold|Au|196.97
+Metals|Powders & Liquids|Platinum|Pt|195.08
+Metals|Lumps|Potassium|K|39.10
+Metals|Lumps|Sodium|Na|22.99
+Metals|Lumps|Lithium|Li|6.94
+Metals|Lumps|Magnesium ribbon|Mg|24.31
+Metals|Lumps|Aluminum|Al|26.98
+Metals|Lumps|Zinc|Zn|65.38
+Metals|Lumps|Iron|Fe|55.85
+Metals|Lumps|Lead|Pb|207.20
+Metals|Lumps|Copper|Cu|63.55
+Metals|Lumps|Silver|Ag|107.87
+Metals|Lumps|Mercury|Hg|200.59
+Metals|Lumps|Gold|Au|196.97
+Metals|Lumps|Platinum|Pt|195.08
+Acids||Sulfuric acid|H₂SO₄|98.08
+Acids||Hydrochloric acid|HCl|36.46
+Acids||Nitric acid|HNO₃|63.01
+Acids||Phosphoric acid|H₃PO₄|98.00
+Acids||Ethanoic acid (acetic acid)|CH₃COOH|60.05
+Alkalis (Bases)||Potassium hydroxide|KOH|56.11
+Alkalis (Bases)||Barium hydroxide|Ba(OH)₂|171.34
+Alkalis (Bases)||Calcium hydroxide|Ca(OH)₂|74.09
+Alkalis (Bases)||Sodium hydroxide|NaOH|40.00
+Alkalis (Bases)||Ammonia solution (aqueous ammonia)|NH₃(aq)|17.03
+Oxides||Calcium oxide|CaO|56.08
+Oxides||Magnesium oxide|MgO|40.30
+Oxides||Aluminum oxide|Al₂O₃|101.96
+Oxides||Zinc oxide|ZnO|81.38
+Oxides||Lead(II) oxide|PbO|223.20
+Oxides||Iron(III) oxide|Fe₂O₃|159.69
+Oxides||Copper(II) oxide|CuO|79.55
+Oxides||Silver(I) oxide|Ag₂O|231.74
+Oxides||Mercury(II) oxide|HgO|216.59
+Oxides||Manganese(IV) oxide|MnO₂|86.94
+Oxides||Silicon dioxide|SiO₂|60.08
+Halides|Powders|Potassium chloride|KCl|74.55
+Halides|Powders|Barium chloride|BaCl₂|208.23
+Halides|Powders|Sodium chloride|NaCl|58.44
+Halides|Powders|Lithium chloride|LiCl|42.39
+Halides|Powders|Cobalt(II) chloride|CoCl₂|129.84
+Halides|Powders|Copper(II) chloride|CuCl₂|134.45
+Halides|Powders|Silver chloride|AgCl|143.32
+Halides|Powders|Ammonium chloride|NH₄Cl|53.49
+Halides|Powders|Potassium iodide|KI|166.00
+Halides|Powders|Copper(I) iodide|CuI|190.45
+Halides|Powders|Lead(II) bromide|PbBr₂|367.01
+Halides|Solutions|Potassium chloride|KCl(aq)|74.55
+Halides|Solutions|Barium chloride|BaCl₂(aq)|208.23
+Halides|Solutions|Sodium chloride|NaCl(aq)|58.44
+Halides|Solutions|Lithium chloride|LiCl(aq)|42.39
+Halides|Solutions|Cobalt(II) chloride|CoCl₂(aq)|129.84
+Halides|Solutions|Copper(II) chloride|CuCl₂(aq)|134.45
+Halides|Solutions|Ammonium chloride|NH₄Cl(aq)|53.49
+Halides|Solutions|Potassium iodide|KI(aq)|166.00
+Halides|Solutions|Sodium iodide|NaI(aq)|149.89
+Sulfides||Zinc sulfide|ZnS|97.44
+Sulfides||Iron(II) sulfide|FeS|87.91
+Sulfides||Lead(II) sulfide|PbS|239.26
+Sulfides||Mercury(II) sulfide|HgS|232.65
+Carbonates|Powders|Calcium carbonate|CaCO₃|100.09
+Carbonates|Powders|Sodium carbonate|Na₂CO₃|105.99
+Carbonates|Powders|Magnesium carbonate|MgCO₃|84.31
+Carbonates|Powders|Zinc carbonate|ZnCO₃|125.39
+Carbonates|Powders|Copper(II) carbonate|CuCO₃|123.55
+Carbonates|Powders|Sodium hydrogencarbonate|NaHCO₃|84.01
+Carbonates|Solutions|Sodium carbonate|Na₂CO₃(aq)|105.99
+Carbonates|Solutions|Sodium hydrogencarbonate|NaHCO₃(aq)|84.01
+Nitrates|Powders|Potassium nitrate|KNO₃|101.10
+Nitrates|Powders|Sodium nitrate|NaNO₃|84.99
+Nitrates|Powders|Lithium nitrate|LiNO₃|68.95
+Nitrates|Powders|Lead(II) nitrate|Pb(NO₃)₂|331.21
+Nitrates|Powders|Silver nitrate|AgNO₃|169.87
+Nitrates|Powders|Ammonium nitrate|NH₄NO₃|80.04
+Nitrates|Powders|Copper(II) nitrate|Cu(NO₃)₂|187.56
+Nitrates|Solutions|Iron(III) nitrate|Fe(NO₃)₃(aq)|241.86
+Nitrates|Solutions|Barium nitrate|Ba(NO₃)₂(aq)|261.34
+Nitrates|Solutions|Lead(II) nitrate|Pb(NO₃)₂(aq)|331.21
+Nitrates|Solutions|Silver nitrate|AgNO₃(aq)|169.87
+Nitrates|Solutions|Potassium nitrate|KNO₃(aq)|101.10
+Nitrates|Solutions|Sodium nitrate|NaNO₃(aq)|84.99
+Nitrates|Solutions|Lithium nitrate|LiNO₃(aq)|68.95
+Nitrates|Solutions|Copper(II) nitrate|Cu(NO₃)₂(aq)|187.56
+Sulfates and Related Salts|Powders|Sodium sulfate|Na₂SO₄|142.04
+Sulfates and Related Salts|Powders|Magnesium sulfate|MgSO₄|120.37
+Sulfates and Related Salts|Powders|Magnesium sulfate (heptahydrate)|MgSO₄·7H₂O|246.47
+Sulfates and Related Salts|Powders|Zinc sulfate|ZnSO₄|161.44
+Sulfates and Related Salts|Powders|Zinc sulfate (heptahydrate)|ZnSO₄·7H₂O|287.54
+Sulfates and Related Salts|Powders|Copper(II) sulfate|CuSO₄|159.61
+Sulfates and Related Salts|Powders|Copper(II) sulfate (pentahydrate)|CuSO₄·5H₂O|249.68
+Sulfates and Related Salts|Powders|Sodium sulfite|Na₂SO₃|126.04
+Sulfates and Related Salts|Powders|Sodium thiosulfate|Na₂S₂O₃|158.11
+Sulfates and Related Salts|Powders|Sodium hydrogensulfate|NaHSO₄|120.06
+Sulfates and Related Salts|Powders|Iron(II) sulfate|FeSO₄|151.91
+Sulfates and Related Salts|Solutions|Sodium sulfate|Na₂SO₄(aq)|142.04
+Sulfates and Related Salts|Solutions|Magnesium sulfate|MgSO₄(aq)|120.37
+Sulfates and Related Salts|Solutions|Zinc sulfate|ZnSO₄(aq)|161.44
+Sulfates and Related Salts|Solutions|Iron(II) sulfate|FeSO₄(aq)|151.91
+Sulfates and Related Salts|Solutions|Copper(II) sulfate|CuSO₄(aq)|159.61
+Sulfates and Related Salts|Solutions|Sodium sulfite|Na₂SO₃(aq)|126.04
+Sulfates and Related Salts|Solutions|Sodium thiosulfate|Na₂S₂O₃(aq)|158.11
+Sulfates and Related Salts|Solutions|Sodium hydrogensulfate|NaHSO₄(aq)|120.06
+Miscellaneous Salts|Powders|Sodium phosphate (trisodium phosphate)|Na₃PO₄|163.94
+Miscellaneous Salts|Powders|Sodium phosphate (dodecahydrate)|Na₃PO₄·12H₂O|380.12
+Miscellaneous Salts|Powders|Potassium permanganate|KMnO₄|158.03
+Miscellaneous Salts|Powders|Potassium chromate|K₂CrO₄|194.19
+Miscellaneous Salts|Powders|Potassium dichromate|K₂Cr₂O₇|294.18
+Miscellaneous Salts|Powders|Ammonium dichromate|(NH₄)₂Cr₂O₇|252.06
+Miscellaneous Salts|Powders|Potassium iodate|KIO₃|214.00
+Miscellaneous Salts|Solutions|Sodium phosphate|Na₃PO₄(aq)|163.94
+Miscellaneous Salts|Solutions|Potassium permanganate|KMnO₄(aq)|158.03
+Miscellaneous Salts|Solutions|Potassium chromate|K₂CrO₄(aq)|194.19
+Miscellaneous Salts|Solutions|Potassium dichromate|K₂Cr₂O₇(aq)|294.18
+Miscellaneous Salts|Solutions|Potassium iodate|KIO₃(aq)|214.00
+Miscellaneous Salts|Solutions|Sodium ethanoate (sodium acetate)|CH₃COONa(aq)|82.03
+Miscellaneous|Lumps|Rock salt|NaCl (principal component)|58.44
+Miscellaneous|Lumps|Limestone|CaCO₃ (principal component)|100.09
+Miscellaneous|Lumps|Ice|H₂O|18.02
+Miscellaneous|Lumps|Sugar (sucrose)|C₁₂H₂₂O₁₁|342.30
+Miscellaneous|Lumps|Coal|Mixture, mainly C|Variable
+Miscellaneous|Powders|Carbon|C|12.01
+Miscellaneous|Powders|Glucose|C₆H₁₂O₆|180.16
+Miscellaneous|Powders|Sulfur|S|32.06
+Miscellaneous|Powders|Gunpowder|Mixture|Variable
+Miscellaneous|Powders|Sodium hydroxide|NaOH|40.00
+Miscellaneous|Powders|Ice (crushed)|H₂O|18.02
+Miscellaneous|Powders|Iodine|I₂|253.81
+Miscellaneous|Liquids & Solutions|Water|H₂O|18.02
+Miscellaneous|Liquids & Solutions|Iodine solution|I₂ (solute)|253.81
+Miscellaneous|Liquids & Solutions|Ethanol|C₂H₅OH|46.07
+Miscellaneous|Liquids & Solutions|Hydrogen peroxide|H₂O₂|34.01
+Gases||Chlorine|Cl₂|70.90
+Gases||Carbon monoxide|CO|28.01
+Gases||Carbon dioxide|CO₂|44.01
+Gases||Hydrogen|H₂|2.02
+Gases||Hydrogen sulfide|H₂S|34.08
+Gases||Ammonia|NH₃|17.03
+Gases||Oxygen|O₂|32.00
+Gases||Nitrogen|N₂|28.02
+Indicators|Solutions|Universal indicator|Mixture|Variable
+Indicators|Solutions|Litmus|Natural dye mixture|Variable
+Indicators|Solutions|Methyl orange|C₁₄H₁₄N₃NaO₃S|327.33
+Indicators|Solutions|Phenolphthalein|C₂₀H₁₄O₄|318.32
+Indicators|Solutions|Thymol blue|C₂₇H₃₀O₅S|466.59
+Indicators|Solutions|Tropaeolin OOO (Orange II)|C₁₆H₁₁N₂NaO₄S|350.32

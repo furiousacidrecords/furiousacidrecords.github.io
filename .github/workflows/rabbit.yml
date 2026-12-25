@@ -1,0 +1,57 @@
+name: Rabbit Chemistry
+on:
+  push:
+    branches: [rabbit-browser-csharp]
+    paths: ['_rabbit/**', '.github/workflows/rabbit.yml']
+  pull_request:
+    paths: ['_rabbit/**', '.github/workflows/rabbit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet publish _rabbit -c Release -o "$RUNNER_TEMP/site"
+      - name: Test compiled lab on desktop and mobile sizes
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install playwright==1.56.0
+          mkdir "$RUNNER_TEMP/web"
+          ln -s "$RUNNER_TEMP/site/wwwroot" "$RUNNER_TEMP/web/RL"
+          "$RUNNER_TEMP/venv/bin/python" _rabbit/check.py "$RUNNER_TEMP/web"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rabbit
+          path: ${{ runner.temp }}/site/wwwroot
+          include-hidden-files: true
+
+  stage:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/rabbit-browser-csharp'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: RL
+      - uses: actions/download-artifact@v4
+        with:
+          name: rabbit
+          path: ${{ runner.temp }}/verified
+      - name: Stage only tested static files in the review branch
+        run: |
+          rsync -a --exclude='*.br' --exclude='*.gz' "$RUNNER_TEMP/verified/" RL/
+          git add -f RL/_framework RL/{index.html,gear.txt,stock.txt,equations.txt,lab-native.css}
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --quiet && exit 0
+          git commit -m 'Stage tested WebAssembly files for the Rabbit Chemistry launcher'
+          git push origin HEAD:refs/heads/rabbit-browser-csharp
