@@ -2,37 +2,48 @@
 // Wait for its first painted title bar before pressing the native maximize button.
 (() => {
     const probe = document.createElement("canvas");
-    probe.width = canvas.width;
+    probe.width = Math.max(canvas.width, labWidth);
     probe.height = 1;
     const pixels = probe.getContext("2d", {willReadFrequently:true});
     const near = (row, x, color, tolerance = 8) =>
         color.every((value, channel) => Math.abs(row[x * 4 + channel] - value) <= tolerance);
     const loader = document.getElementById("lab-loader");
+    let pressed=false, visibleSince=0;
     const timer = setInterval(() => {
         if (!statusLabel.hidden || canvas.width < 800 || canvas.height < 600) return;
         function scan(y) {
             pixels.drawImage(canvas, 0, y, canvas.width, 1, 0, 0, canvas.width, 1);
             return pixels.getImageData(0, 0, canvas.width, 1).data;
         }
-        // Expose the interactive desktop once its title or menu, side panel and work area are painted.
-        // This also handles a previously maximized window on a returning visit.
-        if (loader?.isConnected && near(scan(300),550,[255,255,255]) &&
-            (near(scan(130),405,[212,208,200],14) || near(scan(500),canvas.width-74,[255,255,255]))) {
-            loader.remove();
+        // Only trim a recognized maximized Windows title bar. Never hide a menu.
+        const w=canvas.width;
+        const bar=scan(9);
+        const menu=scan(23);
+        if (near(bar,Math.round(w*.30),[57,86,146],14) &&
+            near(bar,Math.round(w*.75),[131,165,210],14) &&
+            near(menu,Math.round(w*.4),[212,208,200],12)) {
+            titleInset=19;
+            sizeDesktop();
+            loader?.remove();
+            clearInterval(timer);
+            return;
         }
-        // Match the restored title gradient, desktop background and work area together.
+        if (!visibleSince) visibleSince=performance.now();
+        // Older window positions and modal dialogs need an unobscured fallback.
+        if (performance.now()-visibleSince > 120000) loader?.remove();
+        if (pressed) return;
+        // Match the restored title gradient, desktop background and button position together.
         const title = scan(110);
         if (!near(title, 25, [58,110,165]) || !near(title,380,[74,104,161],12) ||
-            !near(title,730,[161,196,235],12) || !near(scan(300),550,[255,255,255])) return;
-        loader?.remove();
-        clearInterval(timer);
+            !near(title,730,[161,196,235],12)) return;
+        pressed=true;
         const bounds=canvas.getBoundingClientRect();
         const x=bounds.left + bounds.width * 776/canvas.width;
         const y=bounds.top + bounds.height * 112/canvas.height;
         mouse("mousemove",x,y,0,0);
         mouse("mousedown",x,y,0,1);
         setTimeout(()=>mouse("mouseup",x,y,0,0),70);
-    }, 200);
+    }, 350);
     setTimeout(()=>clearInterval(timer), 10 * 60 * 1000);
     window.addEventListener("pagehide",event=>{if (!event.persisted) clearInterval(timer);});
 })();

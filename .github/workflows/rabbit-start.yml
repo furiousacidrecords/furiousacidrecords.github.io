@@ -30,4 +30,22 @@ jobs:
         if: always()
         with:
           name: startup
-          path: '*.png'
+          path: 'index.html*.png'
+  compress:
+    if: github.ref == 'refs/heads/rabbit-original-fast-start'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: RL
+      - run: |
+          gzip -9nc RL/simulator.pack > RL/simulator.pack.gz
+          gzip -dc RL/simulator.pack.gz | cmp - RL/simulator.pack
+          git add -f RL/simulator.pack.gz
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --quiet && exit 0
+          git commit -m 'Include verified compressed copy of the unchanged Windows package'
+          git push origin HEAD:refs/heads/rabbit-original-fast-start
