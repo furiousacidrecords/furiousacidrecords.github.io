@@ -14,8 +14,9 @@ if (openStockroom) {
 // Keep one scale for both axes, including after rotation, to preserve pointer mapping.
 const ratio = Math.max(.52, Math.min(2.45, viewport.clientWidth / Math.max(1,viewport.clientHeight)));
 const align = n => Math.round(n / 8) * 8;
-const labWidth = align(Math.max(896, 720 * ratio));
-const labHeight = align(Math.max(720, labWidth / ratio) + 20);
+const classic = new URLSearchParams(location.search).has('classic') || openStockroom;
+const labWidth = classic ? 1024 : align(Math.max(832, 720 * ratio));
+const labHeight = classic ? 768 : Math.min(1080,align(Math.max(720, labWidth / ratio) + 20));
 let titleInset = 0;
 let zoomed = false;
 function sizeDesktop() {
