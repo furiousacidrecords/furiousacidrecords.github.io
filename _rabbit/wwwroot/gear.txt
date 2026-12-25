@@ -1,0 +1,24 @@
+Standard Glassware||Beaker|50 mL|Standard
+Standard Glassware||Beaker|100 mL|Standard
+Standard Glassware||Beaker|250 mL|Standard
+Standard Glassware||Bath|Variable|Heating / Cooling
+Standard Glassware||Erlenmeyer flask|Variable|Standard
+Standard Glassware||Round-bottom flask|Variable|Standard
+Standard Glassware||Evaporating dish|Variable|Evaporation
+Standard Glassware||Test tube|Variable|Standard
+Standard Glassware||Gas tube|Variable|Gas handling
+Standard Glassware||Delivery tube|Variable|Gas transfer
+Standard Glassware||Condenser|Variable|Condensation
+Standard Glassware||Funnel|Variable|Transfer / Filtration
+Standard Glassware||Filter paper|Variable|Filtration
+Measuring Glassware||Burette|Variable|Volumetric
+Measuring Glassware||Pipette|5 mL|Volumetric
+Measuring Glassware||Pipette|10 mL|Volumetric
+Measuring Glassware||Pipette|20 mL|Volumetric
+Measuring Glassware||Pipette|25 mL|Volumetric
+Measuring Glassware||Pasteur pipette|Variable|Transfer
+Measuring Glassware||Graduated cylinder|Variable|Volumetric
+Measuring Glassware||Volumetric flask|100 mL|Volumetric
+Measuring Glassware||Volumetric flask|250 mL|Volumetric
+Measuring Glassware||Gas collector|Variable|Gas measurement
+Measuring Glassware||Gas syringe|Variable|Gas measurement

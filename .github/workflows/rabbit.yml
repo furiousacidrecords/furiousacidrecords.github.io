@@ -2,6 +2,8 @@ name: Rabbit Chemistry
 on:
   push:
     paths: ['_rabbit/**', '.github/workflows/rabbit.yml']
+  pull_request:
+    paths: ['_rabbit/**', '.github/workflows/rabbit.yml']
   workflow_dispatch:
 permissions:
   contents: read

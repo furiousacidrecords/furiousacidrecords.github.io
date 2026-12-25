@@ -1,0 +1,133 @@
+@inject HttpClient Http
+@inject IJSRuntime JS
+@inject NavigationManager Nav
+
+<header>
+  <strong>Rabbit Chemistry</strong>
+  <nav>
+    <a href="/rabbitchemistry/#flask-chart" target="_blank" rel="noopener">Charts</a>
+    <a href="/rabbitchemistry/calculator.html" target="_blank" rel="noopener">Calculator</a>
+    <a href="/rabbitchemistry/#downloads" target="_blank" rel="noopener">Downloads</a>
+  </nav>
+</header>
+<main>
+@if (!ready)
+{
+    <p role="status">@message</p>
+}
+else
+{
+    <div class="toolbar">
+        @foreach (var name in new[]{"Bench","Stockroom","Equations","Notebook"})
+        {
+            <button class="@(tab == name ? "selected" : "")" @onclick="() => tab = name">@name</button>
+        }
+        <button @onclick="Undo" disabled="@(history.Count == 0)">Undo</button>
+        <button @onclick="Save">Save on device</button>
+        <button @onclick="Restore">Restore</button>
+    </div>
+    <p role="status">@message</p>
+    @if (tab == "Bench")
+    {
+        <section class="vessels">
+        @for (int i = 0; i < bench.Length; i++)
+        {
+            int j = i;
+            var v = bench[j];
+            var level = Math.Min(100, v.Volume * 100 / Capacity(v));
+            <button class="glass @(active == j ? "selected" : "")" @onclick="() => active = j">
+                <b>@Label(j)</b>
+                <span class="jar"><span style="height:@(level)%"></span></span>
+                <small>@gear[v.Gear].Name</small>
+                <span>@Fmt(v.Volume) / @Capacity(v) mL</span>
+            </button>
+        }
+        </section>
+        <div class="columns">
+        <section>
+            <h2>@Label(active) · Contents</h2>
+            <label>Glassware
+            <select @key="(active, Current.Gear, message)" value="@Current.Gear" @onchange="ChangeGear">
+                @foreach (var i in containers)
+                {
+                    <option value="@i">@gear[i].Name · @gear[i].Formula</option>
+                }
+            </select></label>
+            @if (Current.Amounts.Count == 0) { <p>No solutes recorded.</p> }
+            @foreach (var (key, value) in Current.Amounts)
+            {
+                <div class="row"><b>@key</b><span>@Fmt(value) mmol</span>
+                    <span>@(Current.Volume > 0 ? Fmt(value / Current.Volume) + " M" : "—")</span></div>
+            }
+            <p><button class="primary" @onclick="OpenStock">Add reagent</button>
+            <button @onclick="Empty">Empty vessel</button></p>
+            <label>Volume (mL) <input type="number" min="0" step="any" @bind="ml" /></label>
+            <button @onclick="Dilute">Add solvent</button>
+            <label>Transfer to
+                <select @bind="destination">
+                    @for(int i=0;i<bench.Length;i++){<option value="@i">@Label(i)</option>}
+                </select>
+            </label>
+            <button @onclick="Transfer">Pour @Fmt(ml) mL</button>
+            <p>Transfers assume uniform mixing. Solvent adds volume only. Reagent amounts represent solutes with negligible volume.</p>
+        </section>
+        <section>
+            <h2>Equation models</h2>
+            <p>Choose a model to consume the limiting reactant. These calculations assume complete conversion and fixed volume. They do not predict real reactions or account for temperature, phases or equilibrium.</p>
+            @if (!Matches.Any()) { <p>No matching model in this vessel.</p> }
+            @foreach (var eq in Matches)
+            {
+                <div class="entry"><small>@eq.Family</small><b>@eq.Text</b>
+                <button @onclick="() => React(eq)">Apply model</button></div>
+            }
+            <button @onclick="Demo">Load neutralization example into empty vessel</button>
+        </section>
+        </div>
+    }
+    else if (tab == "Stockroom")
+    {
+        <section>
+        <h2>Stockroom · @Label(active)</h2>
+        <div class="toolbar">
+            <input placeholder="Name or formula" aria-label="Search reagents" @bind="search" @bind:event="oninput" />
+            <select aria-label="Group" @bind="group"><option value="">All groups</option>
+                @foreach(var g in stock.Select(x=>x.Group).Distinct()){<option>@g</option>}
+            </select>
+            <label>Amount (mmol) <input type="number" min="0" step="any" @bind="amount" /></label>
+        </div>
+        <p>Forms of the same compound share one formula on the bench. Mixtures without a molar mass are reference only.</p>
+        @foreach(var item in stock.Where(x => (group == "" || x.Group == group) && Found(x.Name + " " + x.Formula)))
+        {
+            <div class="row"><span><b>@item.Name</b> @item.Formula<small>@item.Group · @item.Form</small></span>
+            <span>@(item.Mass=="Variable" ? "Mixture" : item.Mass+" g/mol")</span>
+            <button disabled="@(item.Mass=="Variable")" @onclick="() => Dose(item)">Add</button></div>
+        }
+        <h2>Equipment reference</h2>
+        @foreach(var item in gear.Where(x=>Found(x.Name))){
+            <div class="row"><b>@item.Name</b><span>@item.Formula</span><span>@item.Mass</span></div>
+        }
+        </section>
+    }
+    else if(tab == "Equations")
+    {
+        <section>
+            <h2>Equation library</h2>
+            <input type="search" placeholder="Formula or family" aria-label="Search equations" @bind="query" @bind:event="oninput" />
+            <select aria-label="Equation type" @bind="kind">
+              <option value="R">Rule-guided</option><option value="F">Atom balance only</option>
+            </select>
+            @if(kind=="F"){<p>These equations only conserve atoms. They cannot be applied on the bench.</p>}
+            @foreach(var eq in equations.Where(e=>e.Kind==kind && (e.Text+" "+e.Family).Contains(Reagent.Normalize(query),StringComparison.OrdinalIgnoreCase))){
+                <div class="entry"><small>@eq.Family</small><b>@eq.Text</b></div>
+            }
+        </section>
+    }
+    else
+    {
+        <section><h2>Notebook</h2>
+        @if(notes.Count==0){<p>Bench changes appear here. Save to keep a copy in this browser.</p>}
+        @foreach(var note in notes.AsEnumerable().Reverse()){<p>@note</p>}
+        </section>
+    }
+}
+</main>
