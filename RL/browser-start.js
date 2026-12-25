@@ -2,22 +2,22 @@
 // Wait for its first painted title bar before pressing the native maximize button.
 (() => {
     const probe = document.createElement("canvas");
-    probe.width = 1024;
+    probe.width = canvas.width;
     probe.height = 1;
     const pixels = probe.getContext("2d", {willReadFrequently:true});
     const near = (row, x, color, tolerance = 8) =>
         color.every((value, channel) => Math.abs(row[x * 4 + channel] - value) <= tolerance);
     const loader = document.getElementById("lab-loader");
     const timer = setInterval(() => {
-        if (!statusLabel.hidden || canvas.width !== 1024 || canvas.height !== 768) return;
+        if (!statusLabel.hidden || canvas.width < 800 || canvas.height < 600) return;
         function scan(y) {
-            pixels.drawImage(canvas, 0, y, 1024, 1, 0, 0, 1024, 1);
-            return pixels.getImageData(0, 0, 1024, 1).data;
+            pixels.drawImage(canvas, 0, y, canvas.width, 1, 0, 0, canvas.width, 1);
+            return pixels.getImageData(0, 0, canvas.width, 1).data;
         }
         // Expose the interactive desktop once its title or menu, side panel and work area are painted.
         // This also handles a previously maximized window on a returning visit.
         if (loader?.isConnected && near(scan(300),550,[255,255,255]) &&
-            (near(scan(130),405,[212,208,200],14) || near(scan(500),950,[255,255,255]))) {
+            (near(scan(130),405,[212,208,200],14) || near(scan(500),canvas.width-74,[255,255,255]))) {
             loader.remove();
         }
         // Match the restored title gradient, desktop background and work area together.
@@ -27,12 +27,12 @@
         loader?.remove();
         clearInterval(timer);
         const bounds=canvas.getBoundingClientRect();
-        const x=bounds.left + bounds.width * 776/1024;
-        const y=bounds.top + bounds.height * 112/768;
+        const x=bounds.left + bounds.width * 776/canvas.width;
+        const y=bounds.top + bounds.height * 112/canvas.height;
         mouse("mousemove",x,y,0,0);
         mouse("mousedown",x,y,0,1);
         setTimeout(()=>mouse("mouseup",x,y,0,0),70);
-    }, 450);
+    }, 200);
     setTimeout(()=>clearInterval(timer), 10 * 60 * 1000);
     window.addEventListener("pagehide",event=>{if (!event.persisted) clearInterval(timer);});
 })();

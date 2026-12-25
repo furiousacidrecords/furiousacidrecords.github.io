@@ -14,17 +14,18 @@ server=ThreadingHTTPServer(('127.0.0.1',0),Handler)
 threading.Thread(target=server.serve_forever,daemon=True).start()
 with sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path=shutil.which('google-chrome'))
-    for url in ['index.html?original','index.html','index.html?scene=stockroom']:
-        page=browser.new_page(viewport={'width':1280,'height':900})
+    for url in ['index.html','index.html?scene=stockroom']:
+        page=browser.new_page(viewport={'width':390 if '?' in url else 1366,'height':800})
         page.on('pageerror',lambda e:print('pageerror',str(e)[:240]))
         page.on('console',lambda m:print(m.text[:160]) if m.type=='error' or 'Package bytes' in m.text or 'Using original' in m.text else None)
         cdp=page.context.new_cdp_session(page)
         cdp.send('Network.enable')
-        cdp.send('Network.emulateNetworkConditions',dict(offline=False,latency=45,downloadThroughput=2500000,uploadThroughput=1000000))
+        cdp.send('Network.emulateNetworkConditions',dict(offline=False,latency=45,downloadThroughput=25000000,uploadThroughput=1000000))
         start=time.monotonic()
         try:
-            page.goto('http://127.0.0.1:%d/RL/%s'%(server.server_port,url),timeout=150000)
+            page.goto('http://127.0.0.1:%d/RL/%s'%(server.server_port,url),timeout=90000)
             page.wait_for_function("!document.querySelector('#lab-loader') && document.querySelector('#status').hidden",timeout=150000)
+            page.wait_for_timeout(1800)
             print('Ready',url,round(time.monotonic()-start,2),flush=True)
             for row in page.evaluate("performance.getEntriesByType('resource').filter(x=>x.transferSize>500000).map(x=>[x.name,x.transferSize,Math.round(x.startTime),Math.round(x.responseEnd)])"):
                 print(row,flush=True)

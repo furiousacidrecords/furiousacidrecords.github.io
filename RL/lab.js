@@ -10,13 +10,22 @@ if (openStockroom) {
     link.href = "./";
     link.title = "Open a blank lab in a new tab";
 }
+// Match the application's own drawing area to the available space at boot.
+// Keep one scale for both axes, including after rotation, to preserve pointer mapping.
+const ratio = Math.max(.52, Math.min(2.45, viewport.clientWidth / Math.max(1,viewport.clientHeight)));
+const align = n => Math.round(n / 8) * 8;
+const labWidth = align(Math.max(896, 720 * ratio));
+const labHeight = align(Math.max(720, labWidth / ratio) + 20);
+let titleInset = 0;
 let zoomed = false;
-
 function sizeDesktop() {
-    const scale = Math.min(viewport.clientWidth / 1024, viewport.clientHeight / 768) * (zoomed ? 2 : 1);
-    canvas.style.setProperty("width", Math.round(1024 * scale) + "px", "important");
-    canvas.style.setProperty("height", Math.round(768 * scale) + "px", "important");
+    const w = canvas.width, h = canvas.height;
+    const scale = Math.min(viewport.clientWidth / w, viewport.clientHeight / (h-titleInset)) * (zoomed ? 2 : 1);
+    canvas.style.setProperty("width", w*scale + "px", "important");
+    canvas.style.setProperty("height", h*scale + "px", "important");
+    canvas.style.marginTop = -titleInset*scale + "px";
 }
+new ResizeObserver(sizeDesktop).observe(viewport);
 window.addEventListener("resize", sizeDesktop);
 new MutationObserver(sizeDesktop).observe(canvas, {attributes:true, attributeFilter:["width","height"]});
 sizeDesktop();
@@ -241,9 +250,9 @@ async function mountDesktop() {
 var Module={
     canvas,
     // Keep the original desktop independent of the phone's CSS pixel dimensions.
-    guestDisplayWidth:1024,
-    guestDisplayHeight:768,
-    arguments:["-root","/root/base","-mount_drive","/root/files/","d","-nozip","-resolution","1024x768","-w","/home/username/.wine/dosdevices/d:","/bin/wine","d:\\rabbit.exe","-nosplash",...(openStockroom ? ["d:\\Stockroom.cxc"] : [])],
+    guestDisplayWidth:labWidth,
+    guestDisplayHeight:labHeight,
+    arguments:["-root","/root/base","-mount_drive","/root/files/","d","-nozip","-resolution",labWidth+"x"+labHeight,"-w","/home/username/.wine/dosdevices/d:","/bin/wine","d:\\rabbit.exe","-nosplash",...(openStockroom ? ["d:\\Stockroom.cxc"] : [])],
     preRun:[function(){
         ENV.SDL_RENDER_DRIVER="software";
         Module.addRunDependency("desktop");
