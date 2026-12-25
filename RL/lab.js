@@ -10,13 +10,25 @@ if (openStockroom) {
     link.href = "./";
     link.title = "Open a blank lab in a new tab";
 }
+// Match the application's own drawing area to the available space at boot.
+// Keep one scale for both axes, including after rotation, to preserve pointer mapping.
+const ratio = Math.max(.52, Math.min(2.45, viewport.clientWidth / Math.max(1,viewport.clientHeight)));
+const align = n => Math.round(n / 8) * 8;
+const classic = new URLSearchParams(location.search).has('classic') || openStockroom;
+const labWidth = classic ? 1024 : align(Math.max(832, 720 * ratio));
+const labHeight = classic ? 768 : Math.min(1080,align(Math.max(720, labWidth / ratio) + 20));
+let titleInset = 0;
 let zoomed = false;
-
 function sizeDesktop() {
-    const scale = Math.min(viewport.clientWidth / 1024, viewport.clientHeight / 768) * (zoomed ? 2 : 1);
-    canvas.style.setProperty("width", Math.round(1024 * scale) + "px", "important");
-    canvas.style.setProperty("height", Math.round(768 * scale) + "px", "important");
+    const w = canvas.width, h = canvas.height;
+    const scale = Math.min(viewport.clientWidth / w, viewport.clientHeight / (h-titleInset)) * (zoomed ? 2 : 1);
+    canvas.style.setProperty("width", w*scale + "px", "important");
+    canvas.style.setProperty("height", h*scale + "px", "important");
+    canvas.style.marginTop = -titleInset*scale + "px";
+    // Centering may leave space above the canvas. Clip even when the edge is visible.
+    canvas.style.clipPath = titleInset ? "inset(" + (100*titleInset/h) + "% 0 0)" : "none";
 }
+new ResizeObserver(sizeDesktop).observe(viewport);
 window.addEventListener("resize", sizeDesktop);
 new MutationObserver(sizeDesktop).observe(canvas, {attributes:true, attributeFilter:["width","height"]});
 sizeDesktop();
@@ -107,6 +119,21 @@ async function readAsset(name) {
     if (!response.ok) throw new Error("Could not read "+name+" ("+response.status+")");
     return new Uint8Array(await response.arrayBuffer());
 }
+async function loadProgram() {
+    if (typeof rabbitPack !== "undefined" && rabbitPack.endsWith(".gz")) {
+        try {
+            const response = await fetch(rabbitPack);
+            if (!response.ok) throw new Error("Compressed copy unavailable");
+            const stream = response.body.pipeThrough(new DecompressionStream("gzip"));
+            const bytes = new Uint8Array(await new Response(stream).arrayBuffer());
+            if (new TextDecoder().decode(bytes.subarray(0,4)) === "RCLB") return bytes;
+        } catch (err) {
+            console.warn("Using original simulator package", err);
+        }
+    }
+    return readAsset("simulator.pack");
+}
+
 function cacheArchive(archive) {
     const recent=new Map();
     let heldBytes=0;
@@ -174,7 +201,7 @@ async function persistent(name) {
 }
 async function mountDesktop() {
     const [system, application, reagents] = await Promise.all([
-        readAsset("desktop.zip"), readAsset("simulator.pack"), readAsset("reagent-library-33.zip")
+        readAsset("desktop.zip"), loadProgram(), readAsset("reagent-library-33.zip")
     ]);
     console.log("Package bytes",system.length,application.length);
     showMessage("Preparing the simulator…");
@@ -188,8 +215,9 @@ async function mountDesktop() {
     const reagentArchive=await makeFs("ZipFS",{zipData:reagentBuffer});
     const lab=createLabDisk(application,reagentArchive);
     step="opening saved work";
-    const disk=await persistent("RabbitChemistryDisk");
-    const labChanges=await persistent("RabbitChemistryProgramChanges");
+    const [disk, labChanges] = await Promise.all([
+        persistent("RabbitChemistryDisk"), persistent("RabbitChemistryProgramChanges")
+    ]);
     const desktop=await makeFs("OverlayFS",{readable:base,writable:disk});
     const applicationDisk=await makeFs("OverlayFS",{readable:lab,writable:labChanges});
     step="mounting the simulator drives";
@@ -225,9 +253,9 @@ async function mountDesktop() {
 var Module={
     canvas,
     // Keep the original desktop independent of the phone's CSS pixel dimensions.
-    guestDisplayWidth:1024,
-    guestDisplayHeight:768,
-    arguments:["-root","/root/base","-mount_drive","/root/files/","d","-nozip","-resolution","1024x768","-w","/home/username/.wine/dosdevices/d:","/bin/wine","d:\\rabbit.exe","-nosplash",...(openStockroom ? ["d:\\Stockroom.cxc"] : [])],
+    guestDisplayWidth:labWidth,
+    guestDisplayHeight:labHeight,
+    arguments:["-root","/root/base","-mount_drive","/root/files/","d","-nozip","-resolution",labWidth+"x"+labHeight,"-w","/home/username/.wine/dosdevices/d:","/bin/wine","d:\\rabbit.exe","-nosplash",...(openStockroom ? ["d:\\Stockroom.cxc"] : [])],
     preRun:[function(){
         ENV.SDL_RENDER_DRIVER="software";
         Module.addRunDependency("desktop");
