@@ -1,0 +1,17 @@
+name: Rabbit lab browser checks
+on: [push]
+permissions:
+  contents: read
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test bench, dosing, transfers, and small screen
+        run: |
+          python -m pip install playwright -q
+          python -m http.server 8090 &
+          python .github/check-rabbit.py

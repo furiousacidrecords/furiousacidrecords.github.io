@@ -14,6 +14,7 @@
   });
 
   window.addEventListener("message", (event) => {
+    if (event.origin === location.origin && event.source === frame.contentWindow && event.data === "rabbit:expand") frame.classList.toggle("expanded");
     if (event.origin !== location.origin || event.source !== frame.contentWindow || event.data !== "rabbit:open-charts") return;
     if (location.hash !== "#flask-chart") location.hash = "flask-chart";
     glassware.scrollIntoView();
