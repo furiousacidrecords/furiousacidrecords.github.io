@@ -1,21 +1,24 @@
 [
   {
     "edition": "Mescaline (Paperback)",
-    "price": null,
-    "url": null,
-    "confirmed": false
+    "price": 2500,
+    "url": "https://buy.stripe.com/6oU14mcxP1q06dgeub4ZG06",
+    "confirmed": true,
+    "asin": "B0HYKSZLWS"
   },
   {
     "edition": "Methamphetamine Historical Chemistry: Methods (Paperback)",
     "price": 2500,
     "url": "https://buy.stripe.com/8x28wOapHc4EgRU1Hp4ZG03",
-    "confirmed": true
+    "confirmed": true,
+    "asin": "B0HSBX6Q2F"
   },
   {
     "edition": "Cannabis Cultivation (Paperback)",
     "price": 3500,
     "url": "https://buy.stripe.com/9B63cu41jb0A314eub4ZG02",
-    "confirmed": true
+    "confirmed": true,
+    "asin": "B0HRXG6S3J"
   },
   {
     "edition": "Synthèse de drogues (Paperback)",
@@ -39,7 +42,8 @@
     "edition": "Drug Synthesis (Paperback)",
     "price": 3500,
     "url": "https://buy.stripe.com/dRm00i69rgkUeJM99R4ZG05",
-    "confirmed": true
+    "confirmed": true,
+    "asin": "B0HCMMZF89"
   },
   {
     "edition": "Drug Synthesis (Hardcover)",
@@ -51,24 +55,28 @@
     "edition": "Indoor Cultivation Coca, Khat and Kratom (Paperback)",
     "price": 3500,
     "url": "https://buy.stripe.com/aFa6oG69rfgQcBEfyf4ZG04",
-    "confirmed": true
+    "confirmed": true,
+    "asin": "B0GPL18WSK"
   },
   {
     "edition": "The Chemistry Behind Medicine and Drug Discovery: Hidden Passages Volume 1 (Paperback)",
     "price": 3499,
     "url": "https://buy.stripe.com/3cI00i9lDb0A9psdq74ZG00",
-    "confirmed": true
+    "confirmed": true,
+    "asin": "B0GJPYPJTZ"
   },
   {
     "edition": "Furious Acid Coloring Book (Paperback)",
-    "price": null,
-    "url": null,
-    "confirmed": false
+    "price": 999,
+    "url": "https://buy.stripe.com/8x2eVc55n6Kk59c71J4ZG07",
+    "confirmed": true,
+    "asin": "B0GW9BRT6X"
   },
   {
     "edition": "Marijuana Manual: Technical Notebook (Paperback)",
-    "price": null,
-    "url": null,
-    "confirmed": false
+    "price": 3499,
+    "url": "https://buy.stripe.com/cNi14m0P7fgQ6dgadV4ZG08",
+    "confirmed": true,
+    "asin": "B0G8VLPS1K"
   }
 ]
