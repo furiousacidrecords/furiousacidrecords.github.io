@@ -15,7 +15,7 @@ let timer;function tell(s){$('notice').textContent=s;clearTimeout(timer);timer=s
 const opts=(a,i)=>a.map((s,j)=>`<option value="${j}" ${j==i?'selected':''}>${esc(s)}</option>`).join('');
 const hex=a=>Array.from(a,b=>b.toString(16).padStart(2,'0')).join(''),newId=()=>hex(crypto.getRandomValues(new Uint8Array(16))), valid=s=>/^[0-9a-f]{32}$/.test(s),pretty=s=>'FA-'+s.match(/.{4}/g).join('-').toUpperCase(),norm=s=>s.trim().replace(/^fa-/i,'').replace(/[ -]/g,'').toLowerCase();
 function email(subject,body){return 'mailto:'+mail+'?subject='+enc(subject)+'&body='+enc(body)}
-const offers=Object.create(null);
+const prices=Object.create(null),offers=Object.create(null);
 async function loadOffers(){
  try{
  const res=await fetch('/dispatch/prices.json',{cache:'no-store',credentials:'omit'});
@@ -23,18 +23,20 @@ async function loadOffers(){
  const list=await res.json();if(!Array.isArray(list))return;
  for(const item of list){
  let i=books.indexOf(item?.edition);
- if(i<0||item.confirmed!==true||!Number.isSafeInteger(item.price)||item.price<=0||item.price>999900||typeof item.url!=='string'||!/^https:\/\/buy\.stripe\.com\/[a-zA-Z0-9]+$/.test(item.url))continue;
+ if(i<0||item.confirmed!==true||!Number.isSafeInteger(item.price)||item.price<=0||item.price>999900)continue;
+ prices[i]=item.price;
+ if(typeof item.url!=='string'||!/^https:\/\/buy\.stripe\.com\/[a-zA-Z0-9]+$/.test(item.url))continue;
  offers[i]=item;
  }
- if($('book')&&$('request')&&!$('request').disabled&&Object.keys(offers).length){let n=$('book').value;order();$('book').value=n;$('book').onchange()}
+ if($('book')&&$('request')&&!$('request').disabled&&Object.keys(prices).length){let n=$('book').value;order();$('book').value=n;$('book').onchange()}
  }catch{}
 }
 function paymentURL(raw,id){const u=new URL(raw);if(u.origin!=='https://buy.stripe.com'||u.username||u.password||!valid(id)||!/^\/[a-zA-Z0-9_]+$/.test(u.pathname))throw Error();u.searchParams.set('client_reference_id',pretty(id));return u.href}
 function order(){
-app.innerHTML=hero('U.S. print orders','Choose your book.','Pay once for one copy. Follow it from the printer to our dispatch desk and on to your door with one reference.')+`<h2>Print editions</h2><p>Select a title to see how to order. For invoice orders we confirm the current Amazon price and estimated delivery before you pay. Both shipping legs are included.</p><div class="shelf">${books.map((s,i)=>`<button id="book${i}" aria-pressed="false"><small>${s.includes('Hardcover')?'Hardcover':'Paperback'}</small><strong>${esc(s.replace(/ \((Paperback|Hardcover)\)$/,''))}</strong><span>${offers[i]?'Buy now · '+fmt(offers[i].price):'Request invoice'} →</span></button>`).join('')}</div><section id="choose"><label>Selected edition<select id="book">${opts(books,0)}</select></label><p id="terms"></p><button id="request"></button><div id="draft" aria-live="polite"></div></section>`;
-function select(i){$('book').value=String(i);books.forEach((_,j)=>$('book'+j).setAttribute('aria-pressed',String(i===j)));$('draft').innerHTML='';$('request').disabled=false;let item=offers[i];$('terms').textContent=item?'One payment of '+fmt(item.price)+' including shipping.':'Send the request from your email app. We’ll reply with a full-price invoice. No charge or reservation is made here. Never send card details by email.';$('request').textContent=item?'Buy now · '+fmt(item.price):'Prepare invoice request →'}
+app.innerHTML=hero('U.S. print orders','Choose your book.','Pay once for one copy. Follow it from the printer to our dispatch desk and on to your door with one reference.')+`<h2>Print editions</h2><p>Select a title to see how to order. For invoice orders we’ll confirm the total and estimated delivery before you pay. Both shipping legs are included.</p><div class="shelf">${books.map((s,i)=>`<button id="book${i}" aria-pressed="false"><small>${s.includes('Hardcover')?'Hardcover':'Paperback'}</small><strong>${esc(s.replace(/ \((Paperback|Hardcover)\)$/,''))}</strong><span>${offers[i]?'Buy now · '+fmt(offers[i].price):prices[i]?'Request invoice · '+fmt(prices[i]):'Request invoice'} →</span></button>`).join('')}</div><section id="choose"><label>Selected edition<select id="book">${opts(books,0)}</select></label><p id="terms"></p><button id="request"></button><div id="draft" aria-live="polite"></div></section>`;
+function select(i){$('book').value=String(i);books.forEach((_,j)=>$('book'+j).setAttribute('aria-pressed',String(i===j)));$('draft').innerHTML='';$('request').disabled=false;let item=offers[i];$('terms').textContent=item?'One payment of '+fmt(item.price)+' including shipping.':(prices[i]?fmt(prices[i])+' including shipping. ':'')+'Send the request from your email app. We’ll reply with a full-price invoice. No charge or reservation is made here. Never send card details by email.';$('request').textContent=item?'Buy now · '+fmt(item.price):'Prepare invoice request →'}
 books.forEach((_,i)=>$('book'+i).onclick=()=>{select(i);$('choose').scrollIntoView({block:'center'});$('request').focus({preventScroll:true})});$('book').onchange=()=>select(+$('book').value);select(0);
-$('request').onclick=()=>{let id=newId(),i=+$('book').value,b=books[i],item=offers[i],link=root+'#track/'+id,body='Please send a full-price invoice and delivery estimate for one copy of '+b+'.\nReference '+pretty(id)+'\nTracking page '+link+'\nDispatch reference for seller: '+root+'#desk/'+id+'/'+i;
+$('request').onclick=()=>{let id=newId(),i=+$('book').value,b=books[i],item=offers[i],link=root+'#track/'+id,body='Please send a full-price invoice and delivery estimate for one copy of '+b+(prices[i]?' at '+fmt(prices[i]):'')+'.\nReference '+pretty(id)+'\nTracking page '+link+'\nDispatch reference for seller: '+root+'#desk/'+id+'/'+i;
 $('request').disabled=true;
 $('draft').innerHTML=`<h2 style="margin-top:16px">Your tracking reference</h2><code>${pretty(id)}</code><p>Save <a href="${link}" target="_blank" rel="noopener">your tracking page</a>. The first milestone appears after dispatch confirms payment and publishes the update. Keep this reference private.</p>${item?`<a class="btn" href="${esc(paymentURL(item.url,id))}">Continue to secure checkout</a>`:`<a class="btn" href="${email('Book request '+pretty(id),body)}">Open email and send request ↗</a><details><summary>Copy request instead</summary><p>${mail}</p><textarea readonly rows="7">${esc(body)}</textarea></details>`}`}}
 const carriers={USPS:'https://tools.usps.com/go/TrackConfirmAction?tLabels=',UPS:'https://www.ups.com/track?tracknum=',FedEx:'https://www.fedex.com/fedextrack/?trknbr='};
